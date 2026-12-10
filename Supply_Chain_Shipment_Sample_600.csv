@@ -1,0 +1,601 @@
+﻿ID,Country,Managed By,Fulfill Via,Vendor INCO Term,Shipment Mode,Scheduled Delivery Date,Delivered to Client Date,Product Group,Vendor,Line Item Quantity,Line Item Value,Weight (Kilograms),Freight Cost (USD),Line Item Insurance (USD)
+64,Rwanda,PMO - US,Direct Drop,EXW,Air,27-Feb-07,27-Feb-07,ARV,CIPLA LIMITED,10000,99800,7416,64179.42,
+139,Tanzania,PMO - US,Direct Drop,EXW,Air,22-Nov-07,22-Nov-07,HRDT,"Standard Diagnostics, Inc.",10000,200000,3335,28461.1,320
+176,Nigeria,PMO - US,Direct Drop,EXW,Air,3-Oct-07,3-Oct-07,HRDT,"CHEMBIO DIAGNOSTIC SYSTEMS, INC.",10000,270000,3263,20885.78,432
+630,Nigeria,PMO - US,Direct Drop,EXW,Air,25-Feb-09,9-Sep-08,ACT,IDA FOUNDATION,34,1547.68,115,1755.87,2.48
+796,Botswana,PMO - US,Direct Drop,EXW,Air,28-Nov-08,28-Nov-08,HRDT,"Trinity Biotech, Plc",15,450,1,578.01,0.88
+1070,South Africa,PMO - US,Direct Drop,DDP,Air,31-Mar-09,21-Nov-08,ARV,S. BUYS WHOLESALER,1200,3384,Weight Captured Separately,Freight Included in Commodity Cost,6.63
+1079,South Africa,PMO - US,Direct Drop,DDP,Air,25-Jun-09,17-Jun-09,ARV,S. BUYS WHOLESALER,342,1932.3,Weight Captured Separately,Freight Included in Commodity Cost,3.79
+1115,South Africa,PMO - US,Direct Drop,DDP,Truck,15-May-09,23-Apr-09,ARV,S. BUYS WHOLESALER,1000,19770,Weight Captured Separately,3134.85,38.75
+1122,Haiti,PMO - US,Direct Drop,EXW,Air,16-Sep-09,16-Sep-09,HRDT,Orasure Technologies Inc.,60,21000,144,3128.19,41.16
+1179,Vietnam,PMO - US,Direct Drop,FCA,Air,17-Jul-09,17-Jul-09,ARV,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV),8,613.76,48,3366.04,1.2
+1245,Côte d'Ivoire,PMO - US,Direct Drop,EXW,Air,27-Jun-06,27-Jun-06,HRDT,BIO-RAD LABORATORIES (FRANCE),147,11076.45,165,1816.57,
+1643,Côte d'Ivoire,PMO - US,Direct Drop,EXW,Air,8-Apr-08,4-Apr-08,HRDT,"Orgenics, Ltd",70,0.7,Weight Captured Separately,Invoiced Separately,0
+1691,Vietnam,PMO - US,Direct Drop,EXW,Air,7-Jul-08,20-Jun-08,ARV,Aurobindo Pharma Limited,10080,29232,507,4159.45,46.77
+1719,Côte d'Ivoire,PMO - US,Direct Drop,EXW,Air,9-May-08,9-May-08,HRDT,"Orgenics, Ltd",250,2.5,17,Freight Included in Commodity Cost,0
+1888,Rwanda,PMO - US,Direct Drop,CIP,Air,23-Jul-08,22-Jul-08,ARV,Aurobindo Pharma Limited,47879,569281.31,5311,30408.04,910.85
+2257,Guyana,PMO - US,Direct Drop,EXW,Air,25-Feb-09,27-Jan-09,HRDT,"CHEMBIO DIAGNOSTIC SYSTEMS, INC.",100,2700,28,692.38,5.29
+2430,South Africa,PMO - US,Direct Drop,DDP,Air,24-Mar-09,1-Dec-08,ARV,S. BUYS WHOLESALER,5017,24583.3,Weight Captured Separately,Freight Included in Commodity Cost,48.18
+2478,Guyana,PMO - US,Direct Drop,EXW,Air,1-Jul-09,1-Jul-09,HRDT,"Orgenics, Ltd",276,24840,87,1205.7,48.69
+2657,Vietnam,PMO - US,Direct Drop,EXW,Air,11-Aug-06,11-Aug-06,ARV,Aurobindo Pharma Limited,20000,338000,See ASN-55 (ID#:16),See ASN-55 (ID#:16),
+2685,Zambia,PMO - US,Direct Drop,EXW,Air,20-Dec-06,20-Dec-06,ARV,Aurobindo Pharma Limited,60784,1018132,11179,49824.57,
+2721,Zambia,PMO - US,Direct Drop,CIP,Air,6-Jun-07,6-Jun-07,ARV,BRISTOL-MYERS SQUIBB,5408,68952,1072,Freight Included in Commodity Cost,
+2808,Ethiopia,PMO - US,Direct Drop,EXW,Air,20-Nov-07,24-Dec-07,ARV,Aurobindo Pharma Limited,35065,54350.75,2318,6755.81,86.96
+3010,Nigeria,PMO - US,Direct Drop,EXW,Air,12-Mar-08,12-Mar-08,HRDT,"Orgenics, Ltd",3199,255888.01,550,8213.59,409.42
+3037,Ethiopia,PMO - US,Direct Drop,CIP,Air,27-Feb-08,27-Feb-08,HRDT,SUB-SAHARAN BIOMEDICAL P.L.C.,805,62967.1,Weight Captured Separately,Freight Included in Commodity Cost,100.75
+3080,South Africa,PMO - US,Direct Drop,DDP,Truck,24-Apr-08,29-Feb-08,ARV,S. BUYS WHOLESALER,20,563,Weight Captured Separately,Freight Included in Commodity Cost,0.9
+3508,Namibia,PMO - US,Direct Drop,EXW,Air,27-Jan-09,27-Jan-09,HRDT,INVERNESS MEDICAL INNOVATIONS SOUTH AFRICA (PTY) LTD,7,490,See ASN-3110 (ID#:2173),See ASN-3110 (ID#:2173),0.96
+3737,South Africa,PMO - US,Direct Drop,DDP,Air,24-Mar-09,1-Dec-08,ARV,S. BUYS WHOLESALER,824,15515.92,Weight Captured Separately,Freight Included in Commodity Cost,30.41
+3753,South Africa,PMO - US,Direct Drop,DDP,Air,30-Mar-09,23-Jan-09,ARV,S. BUYS WHOLESALER,2,114.9,Weight Captured Separately,Freight Included in Commodity Cost,0.23
+3763,South Africa,PMO - US,Direct Drop,DDP,Air,25-Jun-09,20-Apr-09,ARV,S. BUYS WHOLESALER,334,4559.1,Weight Captured Separately,Freight Included in Commodity Cost,8.94
+3787,South Africa,PMO - US,Direct Drop,DDP,Truck,15-May-09,4-May-09,ARV,S. BUYS WHOLESALER,30,371.1,Weight Captured Separately,Freight Included in Commodity Cost,0.73
+3899,South Africa,PMO - US,Direct Drop,DDP,Truck,8-Sep-09,31-Aug-09,ARV,S. BUYS WHOLESALER,300,7440,Weight Captured Separately,Freight Included in Commodity Cost,14.58
+3956,Vietnam,PMO - US,Direct Drop,FCA,Air,27-Mar-07,27-Mar-07,ARV,Hoffmann-La Roche ltd Basel,200,32688,54,13981.96,
+4432,Haiti,PMO - US,Direct Drop,DDP,Air,18-Apr-08,3-Jan-08,HRDT,REINBOLD EXPORT IMPORT,30,2550,Weight Captured Separately,Freight Included in Commodity Cost,4.08
+4650,Mozambique,PMO - US,Direct Drop,EXW,Air,1-Nov-08,1-Nov-08,HRDT,"Orgenics, Ltd",7690,76.9,2278,23743.01,0.15
+5059,South Africa,PMO - US,Direct Drop,DDP,Air,25-Jun-09,15-Apr-09,ARV,S. BUYS WHOLESALER,9620,68109.6,Weight Captured Separately,Freight Included in Commodity Cost,133.49
+5508,South Africa,PMO - US,Direct Drop,DDP,N/A,29-Jan-08,29-Jan-08,ARV,"JSI R&T INSTITUTE, INC.",3,28.95,Weight Captured Separately,Freight Included in Commodity Cost,0.05
+5675,South Africa,PMO - US,Direct Drop,DDP,Truck,24-Apr-08,29-Feb-08,ARV,S. BUYS WHOLESALER,1000,16400,Weight Captured Separately,Freight Included in Commodity Cost,26.24
+6411,South Africa,PMO - US,Direct Drop,DDP,Air,25-Jun-09,30-Oct-09,ARV,S. BUYS WHOLESALER,3304,18667.6,Weight Captured Separately,Freight Included in Commodity Cost,40.25
+6431,Côte d'Ivoire,PMO - US,Direct Drop,FCA,Air,24-Aug-09,24-Aug-09,ARV,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV),50,2055,99,1939.99,4.03
+6438,South Africa,PMO - US,Direct Drop,DDP,Truck,15-May-09,23-Apr-09,ARV,S. BUYS WHOLESALER,400,832,See ASN-4332 (ID#:1115),See ASN-4332 (ID#:1115),1.63
+6439,South Africa,PMO - US,Direct Drop,DDP,Truck,15-May-09,23-Apr-09,ARV,S. BUYS WHOLESALER,80,750.4,See ASN-4332 (ID#:1115),See ASN-4332 (ID#:1115),1.47
+6544,Vietnam,PMO - US,Direct Drop,CIP,Air,22-Jun-09,22-Jun-09,ARV,BRISTOL-MYERS SQUIBB,120,840,Weight Captured Separately,Freight Included in Commodity Cost,1.65
+6608,Côte d'Ivoire,PMO - US,Direct Drop,FCA,Air,27-Oct-06,27-Oct-06,HRDT,Abbott GmbH & Co. KG,600,48000,205503,4110.88,
+6621,Uganda,PMO - US,Direct Drop,EXW,Air,21-Dec-06,21-Dec-06,ARV,Aurobindo Pharma Limited,6349,12380.55,See ASN-127 (ID#:3955),See ASN-127 (ID#:3955),
+6745,Guyana,PMO - US,Direct Drop,EXW,Air,21-Sep-07,8-Oct-07,HRDT,"Orgenics, Ltd",442,31819.58,100,1928.93,50.91
+6915,South Africa,PMO - US,Direct Drop,DDP,N/A,21-Jan-08,4-Jan-08,ARV,"JSI R&T INSTITUTE, INC.",2500,14525,Weight Captured Separately,Freight Included in Commodity Cost,23.24
+6962,Mozambique,PMO - US,Direct Drop,EXW,Air,13-Jun-08,27-May-08,HRDT,"Orgenics, Ltd",4200,302358,965,7781.88,483.77
+7929,Zambia,PMO - US,Direct Drop,FCA,Air,19-Sep-06,19-Sep-06,HRDT,Abbott GmbH & Co. KG,1000,80000,343,2373.73,
+8100,Zimbabwe,PMO - US,Direct Drop,CIP,Air,10-Jan-08,10-Jan-08,HRDT,Orasure Technologies Inc.,5,1750,Weight Captured Separately,Freight Included in Commodity Cost,2.8
+8192,Rwanda,PMO - US,Direct Drop,CIP,Air,28-Apr-08,11-Mar-08,ARV,CIPLA LIMITED,100000,700000,10303,35034.75,1120
+8460,Vietnam,PMO - US,Direct Drop,EXW,Air,19-Sep-08,19-Sep-08,ARV,Aurobindo Pharma Limited,3840,12326.4,See ASN-2277 (ID#:5793),See ASN-2277 (ID#:5793),19.72
+8604,Vietnam,PMO - US,Direct Drop,EXW,Air,24-Nov-08,24-Nov-08,ARV,Aurobindo Pharma Limited,380,8930,See ASN-2809 (ID#:1955),See ASN-2809 (ID#:1955),17.5
+9024,South Africa,PMO - US,Direct Drop,DDP,Air,3-Apr-09,3-Apr-09,ARV,S. BUYS WHOLESALER,25637,63323.39,Weight Captured Separately,Freight Included in Commodity Cost,124.11
+9032,South Africa,PMO - US,Direct Drop,DDP,Air,7-Apr-09,3-Dec-08,ARV,S. BUYS WHOLESALER,2000,10380,Weight Captured Separately,Freight Included in Commodity Cost,20.34
+9036,South Africa,PMO - US,Direct Drop,DDP,Air,31-Mar-09,21-Nov-08,ARV,S. BUYS WHOLESALER,200,2998,Weight Captured Separately,Freight Included in Commodity Cost,5.88
+9041,South Africa,PMO - US,Direct Drop,DDP,Air,30-Mar-09,21-Jan-09,ARV,S. BUYS WHOLESALER,60,1813.2,Weight Captured Separately,Freight Included in Commodity Cost,3.55
+9078,South Africa,PMO - US,Direct Drop,DDP,Truck,31-Jul-09,21-Apr-09,ARV,S. BUYS WHOLESALER,10,84,Weight Captured Separately,Freight Included in Commodity Cost,0.16
+9145,Namibia,PMO - US,Direct Drop,EXW,Air,5-Jun-09,5-Jun-09,HRDT,"Trinity Biotech, Plc",600,19200,205,6148.29,37.63
+9173,Namibia,PMO - US,Direct Drop,EXW,Air,8-Jun-09,8-Jun-09,ARV,Aurobindo Pharma Limited,800,1072,98,1770.43,2.1
+9187,Vietnam,PMO - US,Direct Drop,CIP,Air,23-Jul-09,23-Jul-09,ARV,BRISTOL-MYERS SQUIBB,80,560,Weight Captured Separately,Freight Included in Commodity Cost,1.1
+9201,South Africa,PMO - US,Direct Drop,DDP,Truck,12-Oct-09,21-Jul-09,ARV,S. BUYS WHOLESALER,260,10670.4,Weight Captured Separately,Freight Included in Commodity Cost,20.91
+9269,Guyana,PMO - US,Direct Drop,EXW,Air,8-Nov-06,8-Nov-06,ARV,Aurobindo Pharma Limited,245,2707.25,13,1020.6,
+9366,Vietnam,PMO - US,Direct Drop,EXW,Air,6-Dec-07,6-Dec-07,ARV,Aurobindo Pharma Limited,1300,10075,270,3850.43,16.12
+9578,Haiti,PMO - US,Direct Drop,EXW,Air,18-Feb-08,18-Feb-08,HRDT,"Trinity Biotech, Plc",250,34750,Weight Captured Separately,Invoiced Separately,55.6
+9656,South Africa,PMO - US,Direct Drop,DDP,Truck,24-Apr-08,24-Apr-08,ARV,S. BUYS WHOLESALER,10,91.9,Weight Captured Separately,Freight Included in Commodity Cost,0.15
+9804,Ethiopia,PMO - US,Direct Drop,EXW,Air,13-Aug-08,13-Aug-08,ANTM,MISSIONPHARMA A/S,32,1434.88,7,399.18,2.3
+9860,South Africa,PMO - US,Direct Drop,DDP,Truck,10-Jul-08,14-Jul-08,ARV,S. BUYS WHOLESALER,1000,5310,Weight Captured Separately,Freight Included in Commodity Cost,8.5
+10390,South Africa,PMO - US,Direct Drop,DDP,Truck,15-May-09,21-Apr-09,ARV,S. BUYS WHOLESALER,30,1970.4,Weight Captured Separately,Freight Included in Commodity Cost,3.86
+10446,Namibia,PMO - US,Direct Drop,EXW,Air,1-Sep-09,1-Sep-09,HRDT,"Orgenics, Ltd",33,2475,25,238.56,4.85
+10500,South Africa,PMO - US,Direct Drop,DDP,Truck,12-Oct-09,12-Oct-09,ARV,S. BUYS WHOLESALER,200,1410,Weight Captured Separately,Freight Included in Commodity Cost,3.04
+10563,Zambia,PMO - US,From RDC,N/A - From RDC,N/A,27-Jul-07,27-Jul-07,ARV,SCMS from RDC,5019,206280.9,1092,4761.51,330.05
+10688,Haiti,PMO - US,From RDC,N/A - From RDC,Air,26-May-08,26-May-08,ARV,SCMS from RDC,11760,39984,3820,35933.8,63.97
+10728,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,22-Sep-08,22-Sep-08,ARV,SCMS from RDC,1894,17708.9,See DN-909 (ID#:10727),See DN-909 (ID#:10727),28.33
+10741,Tanzania,PMO - US,From RDC,N/A - From RDC,Truck,22-Aug-08,22-Aug-08,ARV,SCMS from RDC,46163,436240.35,4237,3482.59,697.98
+10765,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,8-May-09,8-May-09,ARV,SCMS from RDC,2561,67226.25,235,15128.37,131.76
+10767,Swaziland,PMO - US,From RDC,N/A - From RDC,Air,20-May-09,20-May-09,ARV,SCMS from RDC,2345,16063.25,239,2393.34,31.48
+10779,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,16-Jun-09,16-Jun-09,ARV,SCMS from RDC,30000,291600,3364,7329.83,571.54
+10811,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,N/A,8-Mar-07,8-Mar-07,ARV,SCMS from RDC,360,13809.6,630,3660.4,
+10816,Mozambique,PMO - US,From RDC,N/A - From RDC,Air,18-May-07,18-May-07,ARV,SCMS from RDC,409,13251.6,45,348.09,
+10817,Mozambique,PMO - US,From RDC,N/A - From RDC,Air,18-May-07,18-May-07,ARV,SCMS from RDC,250,10275,105,348.09,
+10821,Mozambique,PMO - US,From RDC,N/A - From RDC,Air,17-Apr-07,17-Apr-07,ARV,SCMS from RDC,2997,50949,See DN-44 (ID#:10549),See DN-44 (ID#:10549),
+10824,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,N/A,30-Apr-07,30-Apr-07,ARV,SCMS from RDC,6945,71186.25,650,2457,
+10833,Nigeria,PMO - US,From RDC,N/A - From RDC,N/A,26-Jun-07,26-Jun-07,ARV,SCMS from RDC,1198,4276.86,See DN-172 (ID#:10566),See DN-172 (ID#:10566),
+10844,Rwanda,PMO - US,From RDC,N/A - From RDC,Air,30-Jul-07,30-Jul-07,HRDT,SCMS from RDC,250,8000,78,1324.61,12.8
+10901,Zambia,PMO - US,From RDC,N/A - From RDC,N/A,29-Oct-07,29-Oct-07,ARV,SCMS from RDC,5496,10827.12,6230,25739.49,17.32
+10907,Zambia,PMO - US,From RDC,N/A - From RDC,N/A,25-Jan-08,25-Jan-08,ARV,SCMS from RDC,44135,548156.7,3801,13715.55,877.05
+10950,Tanzania,PMO - US,From RDC,N/A - From RDC,Air,29-Jul-08,29-Jul-08,ARV,SCMS from RDC,50288,170979.2,See DN-826 (ID#:10674),See DN-826 (ID#:10674),273.57
+10965,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,4-Jul-08,4-Jul-08,ARV,SCMS from RDC,15000,393750,1365,9904.65,630
+11023,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,24-Mar-09,24-Mar-09,ARV,SCMS from RDC,2871,75363.75,249,6443.61,147.71
+11025,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,19-Mar-09,19-Mar-09,ARV,SCMS from RDC,49385,562989,5553,11492.86,1103.46
+11026,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,28-Apr-09,28-Apr-09,ARV,SCMS from RDC,12480,512928,2803,8669.38,1005.34
+11037,Kenya,PMO - US,From RDC,N/A - From RDC,Truck,27-Apr-09,27-Apr-09,HRDT,SCMS from RDC,15000,1200000,See DN-1189 (ID#:10759),See DN-1189 (ID#:10759),2352
+11042,Uganda,PMO - US,From RDC,N/A - From RDC,Air,22-May-09,22-May-09,ARV,SCMS from RDC,90,219.6,5,537.32,0.43
+11069,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,28-Sep-09,28-Sep-09,ARV,SCMS from RDC,8732,25322.8,485,7302.48,49.63
+11077,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,18-Dec-09,18-Dec-09,ARV,SCMS from RDC,3,34.2,1,Freight Included in Commodity Cost,0.07
+11092,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,N/A,15-Mar-07,15-Mar-07,ARV,SCMS from RDC,482,37596,See DN-30 (ID#:11091),See DN-30 (ID#:11091),
+11186,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,22-Oct-07,22-Oct-07,HRDT,SCMS from RDC,595,42834.05,200,1642,68.53
+11244,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,31-Jul-08,31-Jul-08,ARV,SCMS from RDC,14277,134917.65,2033,15307.62,215.87
+11250,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,27-Jun-08,27-Jun-08,ARV,SCMS from RDC,3885,62160,467,6299.56,99.46
+11271,Zambia,PMO - US,From RDC,N/A - From RDC,Truck,23-Jul-08,23-Jul-08,ARV,SCMS from RDC,60000,432000,12606,7053.51,691.2
+11282,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,9-Feb-09,9-Feb-09,ARV,SCMS from RDC,4,105.2,1,165,0.21
+11284,Zimbabwe,PMO - US,From RDC,N/A - From RDC,Truck,12-Sep-08,12-Sep-08,ARV,SCMS from RDC,4000,48040,8481,30585.17,76.86
+11291,Uganda,PMO - US,From RDC,N/A - From RDC,Air,9-Dec-08,9-Dec-08,ARV,SCMS from RDC,1144,10696.4,See DN-990 (ID#:11001),See DN-990 (ID#:11001),20.96
+11333,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,16-Jun-09,16-Jun-09,ARV,SCMS from RDC,40000,284800,2970,7329.83,558.21
+11340,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,4-Aug-09,4-Aug-09,ARV,SCMS from RDC,26550,302670,2991,7445.8,593.23
+11358,Ghana,PMO - US,From RDC,N/A - From RDC,Truck,30-Sep-09,12-Aug-09,ARV,SCMS from RDC,129,1.29,Weight Captured Separately,Invoiced Separately,0
+11376,Tanzania,PMO - US,From RDC,N/A - From RDC,Air,6-Jun-07,6-Jun-07,ARV,SCMS from RDC,28512,304508.16,2630,13820.4,
+11411,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,N/A,31-Jul-07,31-Jul-07,HRDT,SCMS from RDC,79,6320,27,286.76,10.11
+11458,Zambia,PMO - US,From RDC,N/A - From RDC,N/A,26-Nov-07,26-Nov-07,ARV,SCMS from RDC,44135,548156.7,4082,13484.72,877.05
+11478,Mozambique,PMO - US,From RDC,N/A - From RDC,Air,12-Nov-07,12-Nov-07,HRDT,SCMS from RDC,4500,144000,1482,1566.19,230.4
+11481,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,19-Feb-08,19-Feb-08,ARV,SCMS from RDC,37039,444838.39,See DN-609 (ID#:11480),See DN-609 (ID#:11480),711.74
+11553,Haiti,PMO - US,From RDC,N/A - From RDC,Air,14-Apr-08,14-Apr-08,ARV,SCMS from RDC,24345,230060.25,See DN-690 (ID#:10706),See DN-690 (ID#:10706),368.1
+11562,Zambia,PMO - US,From RDC,N/A - From RDC,Air,11-Dec-08,11-Dec-08,ARV,SCMS from RDC,2306,18793.9,132,1659.48,36.84
+11573,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,17-Nov-08,17-Nov-08,ARV,SCMS from RDC,2454,8343.6,231,4401.4,16.35
+11577,Zambia,PMO - US,From RDC,N/A - From RDC,Truck,23-Sep-08,23-Sep-08,ARV,SCMS from RDC,26402,249498.9,6986,6269.7,399.2
+11581,Haiti,PMO - US,From RDC,N/A - From RDC,Air,10-Dec-08,10-Dec-08,ARV,SCMS from RDC,1595,3030.5,598,6338.09,5.94
+11587,Ethiopia,PMO - US,From RDC,N/A - From RDC,Air,4-Mar-09,4-Mar-09,ARV,SCMS from RDC,41922,298484.64,3190,14732.36,585.03
+11593,Uganda,PMO - US,From RDC,N/A - From RDC,Air,4-Nov-08,4-Nov-08,ARV,SCMS from RDC,67,1758.75,666,4503,3.45
+11603,Ethiopia,PMO - US,From RDC,N/A - From RDC,Air,3-Mar-09,3-Mar-09,ARV,SCMS from RDC,11549,122650.38,See DN-1052 (ID#:10737),See DN-1052 (ID#:10737),240.39
+11619,Ethiopia,PMO - US,From RDC,N/A - From RDC,Air,4-Mar-09,4-Mar-09,ARV,SCMS from RDC,27588,325538.4,3146,14538.36,638.06
+11623,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,24-Mar-09,24-Mar-09,ARV,SCMS from RDC,326,8557.5,35,6443.61,16.77
+11662,Zambia,PMO - US,From RDC,N/A - From RDC,Truck,4-Sep-09,4-Sep-09,ARV,SCMS from RDC,40126,285697.12,4414,4506.2,559.97
+11667,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,4-Aug-09,4-Aug-09,ARV,SCMS from RDC,149824,3932880,13037,7445.8,7708.44
+11675,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,25-Aug-09,25-Aug-09,ARV,SCMS from RDC,3612,18060,See DN-1387 (ID#:11674),See DN-1387 (ID#:11674),35.4
+11747,Tanzania,PMO - US,From RDC,N/A - From RDC,Air,30-Jul-07,30-Jul-07,ARV,SCMS from RDC,1155,47470.5,255,1388,75.95
+11751,Mozambique,PMO - US,From RDC,N/A - From RDC,Air,15-Aug-07,15-Aug-07,ARV,SCMS from RDC,1306,28079,See DN-258 (ID#:11425),See DN-258 (ID#:11425),44.93
+11818,Zambia,PMO - US,From RDC,N/A - From RDC,N/A,22-Feb-08,22-Feb-08,ARV,SCMS from RDC,92144,875368,See DN-482 (ID#:11496),See DN-482 (ID#:11496),1400.59
+11851,Tanzania,PMO - US,From RDC,N/A - From RDC,Air,25-Feb-08,25-Feb-08,ARV,SCMS from RDC,2580,106038,See DN-559 (ID#:10940),See DN-559 (ID#:10940),169.66
+11877,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,27-Jun-08,27-Jun-08,ARV,SCMS from RDC,25000,300250,2173,9906.63,480.4
+11887,Uganda,PMO - US,From RDC,N/A - From RDC,Air,11-Jul-08,11-Jul-08,ARV,SCMS from RDC,46,368,See DN-797 (ID#:10966),See DN-797 (ID#:10966),0.59
+11914,Kenya,PMO - US,From RDC,N/A - From RDC,Air,26-Aug-08,26-Aug-08,HRDT,SCMS from RDC,4926,157632,2695,11898.8,252.21
+11917,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,28-Sep-08,28-Sep-08,ARV,SCMS from RDC,25000,300250,6124,13353.34,480.4
+11955,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,19-Mar-09,19-Mar-09,ARV,SCMS from RDC,63940,728916,7189,11492.86,1428.68
+11973,Mozambique,PMO - US,From RDC,N/A - From RDC,Air,20-May-09,20-May-09,ARV,SCMS from RDC,616,30800,227,1943.05,60.37
+11996,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,4-Aug-09,4-Aug-09,ARV,SCMS from RDC,4314,49179.6,486,7445.8,96.39
+12026,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,N/A,22-Feb-07,22-Feb-07,ARV,SCMS from RDC,2770,28392.5,See DN-16 (ID#:10540),See DN-16 (ID#:10540),
+12031,Nigeria,PMO - US,From RDC,N/A - From RDC,N/A,17-Apr-07,17-Apr-07,ARV,SCMS from RDC,1200,2580,See DN-72 (ID#:11097),See DN-72 (ID#:11097),
+12174,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,16-Jul-08,16-Jul-08,ARV,SCMS from RDC,957,2775.3,See DN-833 (ID#:11243),See DN-833 (ID#:11243),4.44
+12200,Botswana,PMO - US,From RDC,N/A - From RDC,Truck,25-Mar-08,25-Mar-08,HRDT,SCMS from RDC,200,2,See DN-678 (ID#:12199),See DN-678 (ID#:12199),0
+12207,Kenya,PMO - US,From RDC,N/A - From RDC,Truck,26-May-08,26-May-08,HRDT,SCMS from RDC,1000,79990,Weight Captured Separately,Invoiced Separately,127.98
+12220,Uganda,PMO - US,From RDC,N/A - From RDC,Air,3-Mar-09,3-Mar-09,ARV,SCMS from RDC,312,3681.6,See DN-1083 (ID#:12219),See DN-1083 (ID#:12219),7.22
+12224,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,28-Sep-08,28-Sep-08,ARV,SCMS from RDC,45000,1181250,See DN-921 (ID#:11917),See DN-921 (ID#:11917),1890
+12247,Haiti,PMO - US,From RDC,N/A - From RDC,Air,4-Nov-08,4-Nov-08,ARV,SCMS from RDC,500,875,See DN-944 (ID#:11012),See DN-944 (ID#:11012),1.72
+12303,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air Charter,11-Aug-09,11-Aug-09,ARV,SCMS from RDC,3280,31881.6,229,1854.88,62.49
+12321,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,20-Oct-09,20-Oct-09,ARV,SCMS from RDC,40230,458622,4531,30983.24,898.9
+12329,Uganda,PMO - US,From RDC,N/A - From RDC,Air,23-Nov-09,23-Nov-09,ARV,SCMS from RDC,60,240,4,396.08,0.52
+12418,Zambia,PMO - US,From RDC,N/A - From RDC,N/A,2-Nov-07,2-Nov-07,ARV,SCMS from RDC,1381,2416.75,232,1320.08,3.87
+12487,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,14-Feb-08,14-Feb-08,ARV,SCMS from RDC,8940,120690,See DN-620 (ID#:12168),See DN-620 (ID#:12168),193.1
+12503,Haiti,PMO - US,From RDC,N/A - From RDC,Air,21-Apr-08,21-Apr-08,ARV,SCMS from RDC,3115,25387.25,178,2599,40.62
+12555,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,30-Oct-08,30-Oct-08,ARV,SCMS from RDC,2708,25590.6,See DN-960 (ID#:11945),See DN-960 (ID#:11945),50.16
+12558,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,19-Mar-09,19-Mar-09,ARV,SCMS from RDC,15944,181761.6,1793,11492.86,356.25
+12569,Uganda,PMO - US,From RDC,N/A - From RDC,Air,24-Apr-09,24-Apr-09,ARV,SCMS from RDC,80,3288,19,1381.64,6.44
+12594,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,30-Jun-09,30-Jun-09,ARV,SCMS from RDC,2160,56700,186,1660.07,111.13
+12601,Zambia,PMO - US,From RDC,N/A - From RDC,Truck,15-Sep-09,15-Sep-09,ARV,SCMS from RDC,12294,94786.74,629,8281.69,185.78
+12620,Mozambique,PMO - US,From RDC,N/A - From RDC,Air,6-Jan-10,6-Jan-10,ARV,SCMS from RDC,735,1073.1,47,955.36,2.31
+12625,Nigeria,PMO - US,From RDC,N/A - From RDC,N/A,20-Sep-06,13-Jul-06,HRDT,SCMS from RDC,50000,67500,712,Freight Included in Commodity Cost,
+12637,Rwanda,PMO - US,From RDC,N/A - From RDC,Air,19-Apr-07,19-Apr-07,ARV,SCMS from RDC,38463,383860.74,3450,20896.5,
+12654,Tanzania,PMO - US,From RDC,N/A - From RDC,Air,6-Jul-07,6-Jul-07,HRDT,SCMS from RDC,1539,30780,See DN-144 (ID#:12058),See DN-144 (ID#:12058),
+12667,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,N/A,14-Aug-07,14-Aug-07,ARV,SCMS from RDC,5076,20050.2,See DN-268 (ID#:12074),See DN-268 (ID#:12074),32.08
+12737,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,6-Mar-08,19-Feb-08,ARV,SCMS from RDC,44400,328560,See DN-611 (ID#:12472),See DN-611 (ID#:12472),525.7
+12742,Haiti,PMO - US,From RDC,N/A - From RDC,Air,5-Dec-07,5-Dec-07,ARV,SCMS from RDC,480,2635.2,See DN-458 (ID#:11814),See DN-458 (ID#:11814),4.22
+12798,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,30-Jun-08,30-Jun-08,ARV,SCMS from RDC,48,816,4,213.75,1.31
+12801,Mozambique,PMO - US,From RDC,N/A - From RDC,Air,23-Jun-08,23-Jun-08,ARV,SCMS from RDC,1728,16416,See DN-698 (ID#:10970),See DN-698 (ID#:10970),26.27
+12819,Tanzania,PMO - US,From RDC,N/A - From RDC,Truck,22-Aug-08,22-Aug-08,ARV,SCMS from RDC,32544,94703.04,1608,1700.32,151.52
+12821,Haiti,PMO - US,From RDC,N/A - From RDC,Air,11-Aug-08,11-Aug-08,ARV,SCMS from RDC,1500,3360,See DN-860 (ID#:12820),See DN-860 (ID#:12820),5.38
+12824,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,31-Aug-08,31-Aug-08,ARV,SCMS from RDC,4,105,See DN-888 (ID#:11910),See DN-888 (ID#:11910),0.17
+12920,Mozambique,PMO - US,From RDC,N/A - From RDC,Truck,17-Sep-09,17-Sep-09,ARV,SCMS from RDC,1604,11420.48,120,1799.88,22.38
+13138,Nigeria,PMO - US,Direct Drop,EXW,Air,9-Jan-13,10-Jan-13,HRDT,"Orgenics, Ltd",2744,244216,1186,25193.28,342.39
+13311,Côte d'Ivoire,PMO - US,Direct Drop,EXW,Air,29-Mar-12,29-Mar-12,HRDT,"Orgenics, Ltd",2000,160000,957,18919.56,224.32
+14023,South Africa,PMO - US,Direct Drop,DDP,Truck,19-Oct-09,19-Oct-09,ARV,S. BUYS WHOLESALER,100,3297.8,Weight Captured Separately,Freight Included in Commodity Cost,6.46
+14404,South Africa,PMO - US,Direct Drop,DDP,Ocean,2-Sep-11,2-Sep-11,ARV,STRIDES ARCOLAB LIMITED,150000,430500,9306,10511.33,710.32
+14542,South Africa,PMO - US,Direct Drop,DDP,Air,24-Aug-10,4-Mar-11,ARV,Aurobindo Pharma Limited,6395,19185,Weight Captured Separately,Freight Included in Commodity Cost,41.36
+14929,South Africa,PMO - US,Direct Drop,DDP,Truck,15-Jul-15,15-Jul-15,ARV,PHARMACY DIRECT,9,342.83,Weight Captured Separately,Freight Included in Commodity Cost,0.4
+14931,Rwanda,PMO - US,Direct Drop,FCA,Air,12-May-15,12-May-15,ARV,SWORDS LABORATORIES,1080,43869.6,282,1028.1,45.1
+15131,Zambia,PMO - US,Direct Drop,EXW,Air,11-Sep-13,11-Sep-13,HRDT,"Orgenics, Ltd",6000,480000,2606,38354.26,593.76
+15298,South Africa,PMO - US,Direct Drop,DDP,Truck,12-May-15,12-May-15,ARV,PHARMACY DIRECT,7,99.53,Weight Captured Separately,Freight Included in Commodity Cost,0.1
+15625,Mozambique,PMO - US,Direct Drop,EXW,Air,10-Sep-14,10-Sep-14,HRDT,"Orgenics, Ltd",4708,376640,1914,13489.96,387.19
+15687,South Africa,PMO - US,Direct Drop,DDP,Air,24-Aug-10,24-Aug-10,ARV,Aurobindo Pharma Limited,8474,25422,3206,2154.51,54.81
+15727,Nigeria,PMO - US,Direct Drop,EXW,Air,23-Sep-11,23-Sep-11,ACT,NOVARTIS PHARMA SERVICES AG,1000,39000,711,5433.21,64.35
+15984,South Africa,PMO - US,Direct Drop,DDP,Ocean,8-Apr-11,8-Apr-11,ARV,CIPLA LIMITED,137654,944306.44,9147,11314.2,1558.11
+16084,South Africa,PMO - US,Direct Drop,DDP,Truck,9-Mar-15,9-Mar-15,ARV,PHARMACY DIRECT,1,11.02,Weight Captured Separately,Freight Included in Commodity Cost,0.01
+16998,Tanzania,PMO - US,Direct Drop,EXW,Air,7-Aug-10,9-Aug-10,ARV,Aurobindo Pharma Limited,28663,74523.8,3380,17603.58,160.67
+17003,Mozambique,PMO - US,Direct Drop,FCA,Air,7-Mar-14,7-Mar-14,ARV,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV),120,822,22,828.76,0.85
+17796,Zambia,PMO - US,Direct Drop,FCA,Air,9-Jun-15,9-Jun-15,ARV,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV),2266,69838.12,2277,13894.08,71.79
+17825,Nigeria,PMO - US,Direct Drop,EXW,Air,19-Aug-14,2-Sep-14,HRDT,"Orgenics, Ltd",4987,443843,2022,30257.97,456.27
+17924,South Africa,PMO - US,Direct Drop,DDP,Truck,27-Aug-14,27-Aug-14,ARV,S. BUYS WHOLESALER,143,2391.83,Weight Captured Separately,Freight Included in Commodity Cost,2.96
+18099,South Africa,PMO - US,Direct Drop,DDP,Truck,28-Aug-14,28-Aug-14,ARV,PHARMACY DIRECT,39,117.24,Weight Captured Separately,Freight Included in Commodity Cost,0.12
+18121,South Africa,PMO - US,Direct Drop,DDP,Truck,29-Aug-14,29-Aug-14,ARV,S. BUYS WHOLESALER,206,4365.52,Weight Captured Separately,Freight Included in Commodity Cost,5.4
+18316,Zimbabwe,PMO - US,Direct Drop,EXW,Air,20-Aug-14,20-Aug-14,ARV,STRIDES ARCOLAB LIMITED,14164,131725.2,884,8280.73,135.41
+18664,Vietnam,PMO - US,Direct Drop,EXW,Air,23-Apr-14,23-Apr-14,ARV,HETERO LABS LIMITED,1436,16442.2,2832,7474.2,20.34
+19263,Tanzania,PMO - US,Direct Drop,EXW,Air,30-Jan-12,30-Jan-12,HRDT,"Orgenics, Ltd",1500,120000,714,13836.99,198
+20294,Zambia,PMO - US,Direct Drop,EXW,Air,14-Feb-14,14-Feb-14,ARV,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES),300000,1722000,24233,119474.09,2130.11
+20319,Zambia,PMO - US,Direct Drop,EXW,Air,12-Sep-14,12-Sep-14,HRDT,"Orgenics, Ltd",6000,480000,2439,30885.26,493.44
+20723,South Africa,PMO - US,Direct Drop,DDP,Truck,26-Jan-15,26-Jan-15,ARV,PHARMACY DIRECT,7,99.53,Weight Captured Separately,Freight Included in Commodity Cost,0.1
+21044,Vietnam,PMO - US,Direct Drop,EXW,Air,23-Dec-13,23-Dec-13,ARV,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES),1652,10721.48,146,746.89,13.26
+21378,Uganda,PMO - US,Direct Drop,EXW,Air,10-Dec-13,12-Dec-13,ARV,Aurobindo Pharma Limited,10368,13478.4,Weight Captured Separately,Invoiced Separately,16.67
+23466,Rwanda,PMO - US,Direct Drop,CIP,Air,26-Apr-10,26-Apr-10,ARV,Aurobindo Pharma Limited,2240,83686.4,554,7531.78,164.03
+23524,Côte d'Ivoire,PMO - US,Direct Drop,CIP,Air,20-Feb-12,20-Feb-12,ARV,MERCK SHARP & DOHME IDEA GMBH (FORMALLY MERCK SHARP & DOHME B.V.),1184,20080.64,361,783.22,33.13
+23727,South Africa,PMO - US,Direct Drop,DDP,Truck,24-Aug-15,24-Aug-15,ARV,PHARMACY DIRECT,6,71.03,Weight Captured Separately,Freight Included in Commodity Cost,0.07
+23787,Botswana,PMO - US,Direct Drop,EXW,Air,3-Mar-10,3-Mar-10,HRDT,"Trinity Biotech, Plc",5,160,3,603.53,0.31
+24116,South Africa,PMO - US,Direct Drop,DDP,Truck,27-Aug-14,27-Aug-14,ARV,S. BUYS WHOLESALER,25,659.22,Weight Captured Separately,Freight Included in Commodity Cost,0.82
+24129,Sudan,PMO - US,Direct Drop,EXW,Air,6-Jan-12,6-Jan-12,HRDT,"Orgenics, Ltd",77,6853,36,1712.6,11.31
+24151,Haiti,PMO - US,Direct Drop,CIP,Air,7-Sep-15,7-Sep-15,ARV,"MSD LATIN AMERICA SERVICES, S. DE R.L. DE C.V.",400,22200,Weight Captured Separately,Freight Included in Commodity Cost,26.13
+24865,South Africa,PMO - US,Direct Drop,DDP,Air,24-Jun-10,24-Jun-10,ARV,Aurobindo Pharma Limited,60234,447538.62,3221,3296.57,964.89
+25483,Togo,PMO - US,Direct Drop,EXW,Air,23-Apr-15,23-Apr-15,ARV,HETERO LABS LIMITED,6678,30051,734,3710.65,35.37
+25706,Haiti,PMO - US,Direct Drop,EXW,Air,30-Aug-13,30-Aug-13,ARV,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES),4816,96320,647,4444.33,119.15
+25726,Rwanda,PMO - US,Direct Drop,CIP,Air,30-Jun-10,30-Jun-10,ARV,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES),26100,424125,2586,1170.2,914.41
+26192,Vietnam,PMO - US,Direct Drop,EXW,Air,1-Jun-15,1-Jun-15,ARV,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES),18616,188952.4,2101,4384.01,194.24
+26397,Kenya,PMO - US,Direct Drop,EXW,Air,30-Sep-11,30-Sep-11,HRDT,"Orgenics, Ltd",7318,651302,2556,29339.63,1074.65
+26686,Botswana,PMO - US,Direct Drop,EXW,Air,27-Aug-12,27-Aug-12,HRDT,"Trinity Biotech, Plc",4000,128000,1315,13179.8,179.46
+27563,South Africa,PMO - US,Direct Drop,DDP,Ocean,29-Dec-10,29-Dec-10,ARV,Aurobindo Pharma Limited,28330,188394.5,2645,5112.92,406.18
+27664,Ghana,PMO - US,Direct Drop,EXW,Air,3-Nov-14,3-Nov-14,ARV,HETERO LABS LIMITED,45632,210819.84,4539,22271.36,216.72
+27798,Ethiopia,PMO - US,Direct Drop,EXW,Air,15-Feb-10,15-Feb-10,ARV,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES),7197,32314.53,530,1860.69,69.67
+27964,Haiti,PMO - US,Direct Drop,EXW,Air,13-May-15,13-May-15,ARV,JANSSEN SCIENCES IRELAND UC (FORMERLY JANSSEN R&D IRELAND),140,5040,Weight Captured Separately,Invoiced Separately,5.18
+28210,Tanzania,PMO - US,Direct Drop,EXW,Air,9-Oct-12,9-Oct-12,ARV,Aurobindo Pharma Limited,64980,214434,5578,18826.62,300.64
+28230,Mozambique,PMO - US,Direct Drop,EXW,Air,17-Mar-10,17-Mar-10,HRDT,"Orgenics, Ltd",5200,364000,1179,14110.84,784.78
+28302,South Africa,PMO - US,Direct Drop,DDP,Truck,24-Aug-15,24-Aug-15,ARV,PHARMACY DIRECT,44,532.12,Weight Captured Separately,Freight Included in Commodity Cost,0.55
+28493,Nigeria,PMO - US,Direct Drop,FCA,Air,15-Mar-10,15-Mar-10,ARV,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV),194,7441.84,390,2818.79,16.04
+28908,South Africa,PMO - US,Direct Drop,DDP,Air,8-Dec-10,8-Dec-10,ARV,Aurobindo Pharma Limited,26369,76997.48,3110,5159.33,166.01
+28913,Uganda,PMO - US,Direct Drop,EXW,Air,15-Jan-14,15-Jan-14,ARV,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES),6000,120000,811,4139.95,123.36
+29116,South Africa,PMO - US,Direct Drop,DDP,Truck,9-Mar-15,9-Mar-15,ARV,PHARMACY DIRECT,146,964.58,Weight Captured Separately,Freight Included in Commodity Cost,0.99
+29155,Haiti,PMO - US,Direct Drop,EXW,Air,13-May-15,13-May-15,ARV,JANSSEN SCIENCES IRELAND UC (FORMERLY JANSSEN R&D IRELAND),600,32400,120,1140.71,33.31
+29207,South Africa,PMO - US,Direct Drop,DDP,Truck,27-Aug-14,27-Aug-14,ARV,S. BUYS WHOLESALER,265,2609.69,Weight Captured Separately,Freight Included in Commodity Cost,3.23
+29727,Haiti,PMO - US,Direct Drop,DDU,Truck,28-Jun-10,28-Jun-10,HRDT,REINBOLD EXPORT IMPORT,1000,125000,Weight Captured Separately,Freight Included in Commodity Cost,269.5
+29913,"Congo, DRC",PMO - US,Direct Drop,EXW,Air,29-Jul-13,29-Jul-13,HRDT,"Trinity Biotech, Plc",362,11584,134,1941.34,14.33
+30130,Tanzania,PMO - US,Direct Drop,FCA,Air,2-Oct-14,2-Oct-14,ARV,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV),546,3243.24,See ASN-27718 (ID#:24358),See ASN-27718 (ID#:24358),3.33
+30226,Mozambique,PMO - US,Direct Drop,EXW,Air,4-Sep-12,4-Sep-12,HRDT,"Orgenics, Ltd",5500,440000,14938,43304.68,616.88
+30237,Uganda,PMO - US,Direct Drop,EXW,Air,15-Jul-13,15-Jul-13,HRDT,"Orgenics, Ltd",864,4320,See ASN-20242 (ID#:29951),See ASN-20242 (ID#:29951),5.34
+30720,Rwanda,PMO - US,Direct Drop,EXW,Air,13-Dec-11,13-Dec-11,HRDT,"Trinity Biotech, Plc",873,27936,296,6318.92,46.09
+31670,South Africa,PMO - US,Direct Drop,DDP,Ocean,1-Feb-11,10-Mar-11,ARV,Aurobindo Pharma Limited,19214,191755.72,See ASN-9477 (ID#:26879),See ASN-9477 (ID#:26879),413.43
+32362,Haiti,PMO - US,Direct Drop,CIP,Air,16-Apr-11,16-Apr-11,ARV,MERCK SHARP & DOHME IDEA GMBH (FORMALLY MERCK SHARP & DOHME B.V.),525,8904,159,290,19.2
+34184,Vietnam,PMO - US,Direct Drop,FCA,Air,10-May-11,10-May-11,ARV,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV),36,7434.36,111,7300.68,12.27
+35053,Vietnam,PMO - US,Direct Drop,EXW,Air,5-Jun-12,5-Jun-12,ARV,Aurobindo Pharma Limited,200,2500,546,1340.23,3.5
+35258,Mozambique,PMO - US,Direct Drop,EXW,Air,13-Jan-15,13-Jan-15,HRDT,"Trinity Biotech, Plc",27,864,Weight Captured Separately,Invoiced Separately,1.02
+35488,Nigeria,PMO - US,Direct Drop,EXW,Air,19-Jan-15,16-Jan-15,HRDT,"Orgenics, Ltd",3054,271806,1241,15994.73,279.42
+36005,Rwanda,PMO - US,Direct Drop,EXW,Air,27-Aug-15,27-Aug-15,ARV,EMCURE PHARMACEUTICALS LTD,4011,72198,Weight Captured Separately,Invoiced Separately,74.22
+36019,Tanzania,PMO - US,Direct Drop,EXW,Air,28-Apr-15,28-Apr-15,HRDT,"Orgenics, Ltd",168,13440,73,1806.81,13.82
+36083,Uganda,PMO - US,Direct Drop,EXW,Air,22-Aug-14,22-Aug-14,HRDT,BIO-RAD LABORATORIES (FRANCE),45,55913.85,68,1305.28,57.48
+36416,Zimbabwe,PMO - US,Direct Drop,EXW,Air,18-Jul-14,18-Jul-14,ARV,STRIDES ARCOLAB LIMITED,35000,77000,2180,19328.2,79.16
+37470,"Congo, DRC",PMO - US,Direct Drop,EXW,Air,2-Jul-15,2-Jul-15,HRDT,"Trinity Biotech, Plc",34,1088,See ASN-31750 (ID#:19272),See ASN-31750 (ID#:19272),1.28
+38099,Haiti,PMO - US,Direct Drop,EXW,Ocean,30-Oct-14,30-Oct-14,ARV,HETERO LABS LIMITED,33936,156784.32,14925,22100.46,161.17
+38913,Nigeria,PMO - US,Direct Drop,EXW,Air,9-Jan-13,9-Jan-13,HRDT,"Orgenics, Ltd",792,70488,350,8363.61,98.82
+39823,South Africa,PMO - US,Direct Drop,DDP,Truck,10-Dec-14,10-Dec-14,ARV,S. BUYS WHOLESALER,225,5964.4,Weight Captured Separately,Freight Included in Commodity Cost,7.02
+40152,South Africa,PMO - US,Direct Drop,DDP,Truck,28-Nov-14,28-Nov-14,ARV,PHARMACY DIRECT,8,141.69,Weight Captured Separately,Freight Included in Commodity Cost,0.15
+40496,South Africa,PMO - US,Direct Drop,DDP,Truck,5-Aug-14,5-Aug-14,ARV,PHARMACY DIRECT,18,1254.77,Weight Captured Separately,Freight Included in Commodity Cost,1.29
+40657,Ethiopia,PMO - US,Direct Drop,EXW,Air,29-Jan-10,29-Jan-10,HRDT,"CHEMBIO DIAGNOSTIC SYSTEMS, INC.",140,3780,38,447.73,8.15
+40702,South Sudan,PMO - US,Direct Drop,EXW,Air,3-Jun-15,3-Jun-15,HRDT,"Orgenics, Ltd",45,225,See ASN-31321 (ID#:30363),See ASN-31321 (ID#:30363),0.26
+40779,Mozambique,PMO - US,Direct Drop,EXW,Air,2-May-14,2-May-14,HRDT,"Orgenics, Ltd",8898,711840,3611,24079.79,731.77
+40812,Rwanda,PMO - US,Direct Drop,CIP,Air,29-Apr-10,29-Apr-10,ARV,EMCURE PHARMACEUTICALS LTD,54684,327557.16,3889,31784.09,642.01
+41132,South Africa,PMO - US,Direct Drop,DDP,Truck,4-Jul-14,4-Jul-14,ARV,S. BUYS WHOLESALER,3,19.05,Weight Captured Separately,Freight Included in Commodity Cost,0.02
+41184,South Africa,PMO - US,Direct Drop,DDP,Air,25-Nov-10,8-Dec-10,ARV,Aurobindo Pharma Limited,59681,412395.71,5200,5953.37,889.13
+41238,Afghanistan,PMO - US,Direct Drop,EXW,Air,12-Jul-15,12-Jul-15,ANTM,IMRES B.V.,32,800,68,555.49,0.94
+41791,Ghana,PMO - US,Direct Drop,EXW,Air,17-Jun-14,17-Jun-14,ARV,CIPLA LIMITED,24917,284053.8,3227,20654.13,292.01
+41957,South Africa,PMO - US,Direct Drop,DDP,Truck,12-May-15,12-May-15,ARV,PHARMACY DIRECT,2,51.19,Weight Captured Separately,Freight Included in Commodity Cost,0.05
+42195,South Africa,South Africa Field Office,Direct Drop,DDP,Truck,16-Apr-13,16-Apr-13,ARV,S. BUYS WHOLESALER,6304,129614.89,Weight Captured Separately,Freight Included in Commodity Cost,160.33
+42274,South Africa,PMO - US,Direct Drop,DDP,Ocean,13-Jun-11,15-Sep-11,ARV,Aurobindo Pharma Limited,76097,506045.05,7105,6121.41,834.97
+43116,South Africa,PMO - US,Direct Drop,DDP,Truck,6-Feb-14,6-Feb-14,ARV,S. BUYS WHOLESALER,44,311.64,Weight Captured Separately,Freight Included in Commodity Cost,0.39
+43430,South Africa,PMO - US,Direct Drop,DDP,Ocean,5-Apr-11,5-Apr-11,ARV,CIPLA LIMITED,105707,725150.02,7092,7704.77,1196.5
+43932,South Africa,PMO - US,Direct Drop,DDP,Truck,27-Aug-14,27-Aug-14,ARV,S. BUYS WHOLESALER,55,1814.33,Weight Captured Separately,Freight Included in Commodity Cost,2.24
+44099,Haiti,PMO - US,Direct Drop,FCA,Air,20-Jun-13,20-Jun-13,ARV,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV),612,3635.28,76,1286.68,4.5
+44263,Zambia,PMO - US,Direct Drop,EXW,Air,23-Jul-13,23-Jul-13,HRDT,"Trinity Biotech, Plc",2730,87360,890,11367.59,108.06
+44373,Vietnam,PMO - US,Direct Drop,EXW,Air,1-Mar-12,1-Mar-12,ARV,Aurobindo Pharma Limited,13000,29900,See ASN-13475 (ID#:15772),See ASN-13475 (ID#:15772),49.34
+44501,Vietnam,PMO - US,Direct Drop,FCA,Air,11-Dec-12,11-Dec-12,ARV,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV),396,6023.16,53,439.17,8.44
+44922,Haiti,PMO - US,Direct Drop,DDP,Truck,28-Jun-12,5-Jul-12,HRDT,REINBOLD EXPORT IMPORT,1250,160937.5,Weight Captured Separately,Freight Included in Commodity Cost,225.63
+45287,South Africa,PMO - US,Direct Drop,DDP,Ocean,14-Sep-11,14-Sep-11,ARV,Aurobindo Pharma Limited,25000,204250,3313,5192.74,337.01
+46010,Rwanda,PMO - US,Direct Drop,CIP,Air,9-Dec-10,9-Dec-10,ARV,HETERO LABS LIMITED,63254,166990.56,3700,Freight Included in Commodity Cost,360.03
+46177,South Africa,PMO - US,Direct Drop,DDP,Truck,29-Aug-14,29-Aug-14,ARV,S. BUYS WHOLESALER,104,2036.11,Weight Captured Separately,Freight Included in Commodity Cost,2.52
+46411,Côte d'Ivoire,PMO - US,Direct Drop,EXW,Air,22-Jan-14,22-Jan-14,HRDT,"Orgenics, Ltd",4400,352000,1808,23237.62,435.42
+46625,Sudan,PMO - US,Direct Drop,EXW,Air,1-Nov-10,1-Nov-10,HRDT,"Standard Diagnostics, Inc.",24,480,75,1539.55,1.03
+47587,Guyana,PMO - US,Direct Drop,EXW,Air,24-Sep-14,24-Sep-14,HRDT,"Orgenics, Ltd",605,60500,Weight Captured Separately,Invoiced Separately,62.19
+47616,Zimbabwe,PMO - US,Direct Drop,FCA,Air,8-Jul-13,8-Jul-13,ARV,LAWRENCE LABORATORIES (SUBSIDIARY OF BRISTOL MYERS SQUIBB),703,4921,162,2365.05,6.09
+47722,South Africa,PMO - US,Direct Drop,DDP,Truck,24-Aug-15,24-Aug-15,ARV,PHARMACY DIRECT,10,234.38,Weight Captured Separately,Freight Included in Commodity Cost,0.24
+48655,South Africa,PMO - US,Direct Drop,DDP,Truck,27-Aug-14,27-Aug-14,ARV,S. BUYS WHOLESALER,20,66.33,Weight Captured Separately,Freight Included in Commodity Cost,0.08
+48945,Uganda,PMO - US,Direct Drop,EXW,Ocean,6-Nov-13,6-Nov-13,ARV,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES),165179,1072011.71,37127,33981.11,1326.08
+48994,Vietnam,PMO - US,Direct Drop,EXW,Air,3-Nov-14,3-Nov-14,ARV,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES),20000,162000,4168,6717.79,166.54
+49116,Tanzania,PMO - US,Direct Drop,FCA,Air,26-Aug-14,26-Aug-14,ARV,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV),268,8259.76,261,2569.33,8.49
+49540,South Sudan,PMO - US,Direct Drop,EXW,Air,23-May-13,23-May-13,ARV,Aurobindo Pharma Limited,625,781.25,34,1191.93,0.97
+49587,South Africa,PMO - US,Direct Drop,DDP,Truck,27-Aug-14,27-Aug-14,ARV,S. BUYS WHOLESALER,50,3857.34,Weight Captured Separately,Freight Included in Commodity Cost,4.77
+49660,South Sudan,PMO - US,Direct Drop,EXW,Air,25-Jul-15,25-Jul-15,HRDT,"Trinity Biotech, Plc",10,320,See ASN-31765 (ID#:41640),See ASN-31765 (ID#:41640),0.38
+50483,Rwanda,PMO - US,Direct Drop,CIP,Air,19-Nov-09,19-Nov-09,ARV,Aurobindo Pharma Limited,250,2.5,24,280.23,0
+50739,South Africa,PMO - US,Direct Drop,DDP,Ocean,1-Feb-11,4-Mar-11,ARV,Aurobindo Pharma Limited,120,541.2,10,19518.98,1.17
+50752,Mali,PMO - US,Direct Drop,EXW,Air,18-Feb-15,18-Feb-15,HRDT,"Orgenics, Ltd",150,12000,66,2572.91,12.34
+50758,Tanzania,PMO - US,Direct Drop,EXW,Air,10-Feb-10,10-Feb-10,HRDT,"Standard Diagnostics, Inc.",11990,287760,3997,28620.81,564.01
+50901,Uganda,PMO - US,Direct Drop,EXW,Air,14-Jun-14,14-Jun-14,HRDT,"Orgenics, Ltd",6000,480000,2432,23178.68,493.44
+50968,South Africa,PMO - US,Direct Drop,DDP,Truck,29-Aug-14,29-Aug-14,ARV,S. BUYS WHOLESALER,91,6925.86,Weight Captured Separately,Freight Included in Commodity Cost,8.57
+51578,South Africa,PMO - US,Direct Drop,DDP,Truck,27-Aug-14,27-Aug-14,ARV,S. BUYS WHOLESALER,8,136.19,Weight Captured Separately,Freight Included in Commodity Cost,0.17
+51608,Cameroon,PMO - US,Direct Drop,EXW,Air,23-Jul-15,23-Jul-15,HRDT,Orasure Technologies Inc.,25,8750,Weight Captured Separately,Invoiced Separately,10.3
+51888,South Africa,PMO - US,Direct Drop,DDP,Truck,5-Nov-14,5-Nov-14,ARV,PHARMACY DIRECT,10,249.54,Weight Captured Separately,Freight Included in Commodity Cost,0.26
+51969,South Africa,PMO - US,Direct Drop,DDP,Truck,27-Aug-14,27-Aug-14,ARV,S. BUYS WHOLESALER,67,1321.12,Weight Captured Separately,Freight Included in Commodity Cost,1.63
+52354,Zambia,PMO - US,Direct Drop,EXW,Air,11-Mar-15,11-Mar-15,HRDT,"Orgenics, Ltd",1364,109120,553,7845.09,112.18
+52398,Uganda,PMO - US,Direct Drop,EXW,Ocean,8-Nov-13,8-Nov-13,ARV,STRIDES ARCOLAB LIMITED,71348,227600.12,4334,8144.11,281.54
+52520,South Africa,PMO - US,Direct Drop,DDP,Truck,12-May-10,12-May-10,ARV,S. BUYS WHOLESALER,200,9382.78,Weight Captured Separately,Freight Included in Commodity Cost,20.23
+52704,Uganda,PMO - US,Direct Drop,EXW,Air,9-Mar-10,9-Mar-10,ARV,EMCURE PHARMACEUTICALS LTD,384,10018.56,40,990.07,19.64
+52837,Nigeria,PMO - US,Direct Drop,EXW,Air,30-Jun-15,26-Jun-15,HRDT,"Orgenics, Ltd",4657,414473,2307,21672.24,487.83
+52871,South Africa,PMO - US,Direct Drop,DDP,Air,24-Aug-10,20-Sep-10,ARV,Aurobindo Pharma Limited,33711,85288.83,1810,2016.42,183.88
+53327,Mali,PMO - US,Direct Drop,EXW,Air,19-Mar-14,19-Mar-14,HRDT,"Orgenics, Ltd",431,34480,186,5346.38,35.45
+53556,Tanzania,PMO - US,Direct Drop,EXW,Air,21-Nov-13,21-Nov-13,ARV,Aurobindo Pharma Limited,19000,216600,1909,9612.49,267.93
+53650,South Africa,PMO - US,Direct Drop,DDP,Truck,14-May-10,14-May-10,ARV,S. BUYS WHOLESALER,40,656.64,Weight Captured Separately,Freight Included in Commodity Cost,1.42
+53852,South Africa,South Africa Field Office,Direct Drop,DDP,Truck,16-Apr-13,16-Apr-13,ARV,S. BUYS WHOLESALER,545,13007.18,Weight Captured Separately,Freight Included in Commodity Cost,16.09
+54348,Tanzania,PMO - US,Direct Drop,EXW,Air,31-Dec-12,31-Dec-12,HRDT,"Orgenics, Ltd",1568,125440,678,12950.74,175.87
+54513,South Africa,PMO - US,Direct Drop,DDP,Truck,28-Dec-09,28-Dec-09,ARV,S. BUYS WHOLESALER,3200,19098.79,Weight Captured Separately,Freight Included in Commodity Cost,41.18
+54545,South Africa,PMO - US,Direct Drop,DDP,Air,9-Jun-10,9-Jun-10,ARV,Aurobindo Pharma Limited,38400,112128,4528,6369.79,241.75
+54973,Côte d'Ivoire,PMO - US,Direct Drop,FCA,Ocean,23-Mar-12,23-Mar-12,ARV,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV),14420,444424.4,Weight Captured Separately,Invoiced Separately,733.3
+55030,Côte d'Ivoire,PMO - US,Direct Drop,CIP,Air,27-Oct-10,27-Oct-10,ARV,MERCK SHARP & DOHME IDEA GMBH (FORMALLY MERCK SHARP & DOHME B.V.),2000,100800,269,1315.14,217.32
+55159,Zambia,PMO - US,Direct Drop,EXW,Air,28-Jan-10,28-Jan-10,HRDT,"Orgenics, Ltd",1820,131040,See ASN-5853 (ID#:24427),See ASN-5853 (ID#:24427),256.84
+55180,Uganda,PMO - US,Direct Drop,FCA,Air,4-May-10,4-May-10,ARV,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV),100,3616,36,1084.27,7.8
+56167,South Africa,PMO - US,Direct Drop,DDP,Truck,31-May-10,31-May-10,ARV,S. BUYS WHOLESALER,100,3988.5,Weight Captured Separately,Freight Included in Commodity Cost,8.6
+56468,Cameroon,PMO - US,Direct Drop,EXW,Air,10-Jun-14,10-Jun-14,HRDT,"Orgenics, Ltd",5000,400000,2020,29918.58,494.8
+56940,Uganda,PMO - US,Direct Drop,EXW,Air,30-Oct-13,30-Oct-13,ARV,CIPLA LIMITED,16716,76893.6,1874,7487.81,95.12
+57257,South Africa,PMO - US,Direct Drop,DDP,Ocean,15-Dec-10,11-Feb-11,ARV,STRIDES ARCOLAB LIMITED,122743,303175.21,Weight Captured Separately,Freight Included in Commodity Cost,653.65
+57540,"Congo, DRC",PMO - US,Direct Drop,EXW,Air,28-Nov-13,28-Nov-13,ARV,Aurobindo Pharma Limited,75,825,See ASN-20218 (ID#:20450),See ASN-20218 (ID#:20450),1.02
+57902,Côte d'Ivoire,PMO - US,Direct Drop,CIP,Air,15-Jan-10,15-Jan-10,ARV,BRISTOL-MYERS SQUIBB,386,3667,78,570.75,7.19
+57959,Côte d'Ivoire,PMO - US,Direct Drop,EXW,Air,21-Jul-15,21-Jul-15,HRDT,"Orgenics, Ltd",7000,560000,2836,Freight Included in Commodity Cost,659.12
+58425,South Africa,PMO - US,Direct Drop,DDP,Truck,19-Nov-09,19-Nov-09,ARV,S. BUYS WHOLESALER,1,19.97,Weight Captured Separately,Freight Included in Commodity Cost,0.04
+58731,South Africa,PMO - US,Direct Drop,DDP,Truck,29-Aug-14,29-Aug-14,ARV,S. BUYS WHOLESALER,94,311.73,Weight Captured Separately,Freight Included in Commodity Cost,0.39
+59448,Vietnam,PMO - US,Direct Drop,EXW,Air,29-Jul-14,29-Jul-14,ARV,HETERO LABS LIMITED,10700,37985,See ASN-26923 (ID#:13027),See ASN-26923 (ID#:13027),39.05
+59776,Zambia,PMO - US,Direct Drop,EXW,Air,20-Dec-11,16-Dec-11,HRDT,"Orgenics, Ltd",2870,229600,1368,25037.09,378.84
+59847,South Africa,PMO - US,Direct Drop,DDP,Truck,3-Oct-14,3-Oct-14,ARV,PHARMACY DIRECT,6,132.02,Weight Captured Separately,Freight Included in Commodity Cost,0.14
+59896,Uganda,PMO - US,Direct Drop,EXW,Air,3-Oct-13,3-Oct-13,ARV,CIPLA LIMITED,97380,641734.2,8722,32208.32,793.83
+60105,South Africa,PMO - US,Direct Drop,DDP,Truck,12-May-15,12-May-15,ARV,PHARMACY DIRECT,3,65.49,Weight Captured Separately,Freight Included in Commodity Cost,0.07
+60261,Guyana,PMO - US,Direct Drop,EXW,Air,13-Oct-10,13-Oct-10,ARV,Aurobindo Pharma Limited,400,14400,Weight Captured Separately,Invoiced Separately,31.05
+60359,Burundi,PMO - US,Direct Drop,EXW,Air,30-Oct-13,30-Oct-13,HRDT,"CHEMBIO DIAGNOSTIC SYSTEMS, INC.",428,11812.8,47,732.47,14.61
+60439,South Africa,PMO - US,Direct Drop,DDP,Truck,29-Oct-09,29-Oct-09,ARV,S. BUYS WHOLESALER,770,20108.36,Weight Captured Separately,Freight Included in Commodity Cost,39.41
+60547,Ethiopia,PMO - US,Direct Drop,EXW,Air,26-Apr-12,26-Apr-12,HRDT,"Trinity Biotech, Plc",24,768,8,315.44,1.08
+61282,Ghana,PMO - US,Direct Drop,EXW,Air,21-Nov-14,21-Nov-14,ARV,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES),38433,412770.42,4656,31521.65,424.33
+61518,"Congo, DRC",PMO - US,Direct Drop,EXW,Air,5-Sep-14,5-Sep-14,HRDT,"Trinity Biotech, Plc",65,2080,See ASN-26738 (ID#:15115),See ASN-26738 (ID#:15115),2.14
+61521,Haiti,PMO - US,Direct Drop,EXW,Air,6-Dec-12,6-Dec-12,HRDT,"Orgenics, Ltd",1500,150000,714,11293.85,185.55
+61664,Kenya,PMO - US,Direct Drop,EXW,Air,22-Mar-12,22-Mar-12,HRDT,"Orgenics, Ltd",7982,710398,2278,31382.03,995.98
+61715,Rwanda,PMO - US,Direct Drop,EXW,Air,29-Jun-12,29-Jun-12,ARV,CIPLA LIMITED,4192,35632,1514,6072.8,49.96
+62107,Vietnam,PMO - US,Direct Drop,EXW,Air,5-Jun-12,5-Jun-12,ARV,Aurobindo Pharma Limited,300,555,See ASN-14875 (ID#:35053),See ASN-14875 (ID#:35053),0.78
+62227,South Africa,South Africa Field Office,Direct Drop,DDP,Truck,16-Apr-13,16-Apr-13,ARV,S. BUYS WHOLESALER,51,1217.19,Weight Captured Separately,Freight Included in Commodity Cost,1.51
+62421,South Africa,PMO - US,Direct Drop,DDP,Truck,10-Dec-14,10-Dec-14,ARV,S. BUYS WHOLESALER,912,12596.09,Weight Captured Separately,Freight Included in Commodity Cost,14.83
+62968,Vietnam,PMO - US,Direct Drop,EXW,Air,23-Oct-09,23-Oct-09,ARV,Aurobindo Pharma Limited,2520,6048,See ASN-5132 (ID#:22186),See ASN-5132 (ID#:22186),11.85
+63292,Vietnam,PMO - US,Direct Drop,FCA,Air,1-Oct-14,1-Oct-14,ARV,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV),400,9304,52,379.77,9.56
+63409,Ethiopia,PMO - US,Direct Drop,EXW,Air,28-Apr-15,28-Apr-15,HRDT,"SHANGHAI KEHUA BIOENGINEERING CO.,LTD.  (KHB)",4000,98000,2764,40716.16,115.35
+63561,Zimbabwe,PMO - US,Direct Drop,FCA,Air,21-May-15,21-May-15,ARV,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV),6914,213089.48,6090,41141.5,250.81
+63988,"Congo, DRC",PMO - US,Direct Drop,EXW,Air,20-Sep-13,20-Sep-13,HRDT,"Orgenics, Ltd",2407,12035,See ASN-20472 (ID#:38266),See ASN-20472 (ID#:38266),14.89
+64320,Swaziland,PMO - US,Direct Drop,EXW,Air,19-Feb-15,19-Feb-15,HRDT,"Orgenics, Ltd",39,195,See ASN-29141 (ID#:63419),See ASN-29141 (ID#:63419),0.2
+64329,Côte d'Ivoire,PMO - US,Direct Drop,FCA,Air,24-Sep-13,24-Sep-13,ARV,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV),340,10478.8,336,5755.58,12.96
+64493,Kenya,PMO - US,Direct Drop,EXW,Air,12-Nov-10,12-Nov-10,HRDT,"Orgenics, Ltd",7243,644627,1247,13765.81,1389.82
+64558,Uganda,PMO - US,Direct Drop,EXW,Air,16-Nov-13,16-Nov-13,ARV,CIPLA LIMITED,39449,319536.9,5714,20416.03,395.27
+64664,South Africa,PMO - US,Direct Drop,DDP,Ocean,5-Oct-11,5-Oct-11,ARV,Aurobindo Pharma Limited,120,1791.6,12,160.52,2.96
+64864,Ethiopia,PMO - US,Direct Drop,EXW,Air,27-Apr-15,27-Apr-15,HRDT,"CHEMBIO DIAGNOSTIC SYSTEMS, INC.",360,11700,112,1414.69,13.77
+64995,Nigeria,PMO - US,Direct Drop,EXW,Air,23-Dec-13,10-Dec-13,HRDT,"Orgenics, Ltd",9330,830370,3787,61637.1,1027.17
+65037,South Africa,PMO - US,Direct Drop,DDP,Truck,31-May-10,31-May-10,ARV,S. BUYS WHOLESALER,40,544.11,Weight Captured Separately,Freight Included in Commodity Cost,1.17
+65049,Haiti,PMO - US,Direct Drop,EXW,Air,8-Apr-10,8-Apr-10,ARV,Aurobindo Pharma Limited,740,27750,183,2418.62,59.83
+65165,South Africa,PMO - US,Direct Drop,DDP,Ocean,7-Dec-11,6-Dec-11,ARV,CIPLA LIMITED,40040,82482.4,Weight Captured Separately,Freight Included in Commodity Cost,136.1
+65323,Tanzania,PMO - US,Direct Drop,EXW,Air,27-Dec-13,27-Dec-13,ARV,CIPLA LIMITED,53239,431235.9,7696,33442.63,533.44
+65408,Zambia,PMO - US,Direct Drop,EXW,Air,24-Jul-13,24-Jul-13,HRDT,"Trinity Biotech, Plc",6900,220800,2262,27038.58,273.13
+65640,Namibia,PMO - US,Direct Drop,EXW,Air,31-Aug-09,31-Aug-09,HRDT,"Trinity Biotech, Plc",750,24000,265,2906.31,47.04
+65849,South Africa,PMO - US,Direct Drop,DDP,Truck,27-Aug-14,27-Aug-14,ARV,S. BUYS WHOLESALER,132,2983.26,Weight Captured Separately,Freight Included in Commodity Cost,3.69
+66333,South Africa,PMO - US,Direct Drop,DDP,Truck,31-May-10,31-May-10,ARV,S. BUYS WHOLESALER,400,2864.03,Weight Captured Separately,Freight Included in Commodity Cost,6.17
+66352,South Africa,PMO - US,Direct Drop,DDP,Truck,9-Mar-15,9-Mar-15,ARV,PHARMACY DIRECT,20,428.71,Weight Captured Separately,Freight Included in Commodity Cost,0.44
+66585,Nigeria,PMO - US,Direct Drop,EXW,Air,18-Sep-13,24-Sep-13,HRDT,"Orgenics, Ltd",3056,271984,1248,13325.5,336.44
+67057,Rwanda,PMO - US,Direct Drop,EXW,Air,17-Oct-14,17-Oct-14,HRDT,"Orgenics, Ltd",1891,151280,766,14125.63,155.52
+67448,South Africa,PMO - US,Direct Drop,DDP,Truck,25-Jun-14,25-Jun-14,ARV,PHARMACY DIRECT,91,1644.26,Weight Captured Separately,Freight Included in Commodity Cost,1.69
+67634,South Africa,PMO - US,Direct Drop,DDP,Truck,3-Oct-14,3-Oct-14,ARV,PHARMACY DIRECT,33,1168.83,Weight Captured Separately,Freight Included in Commodity Cost,1.2
+68219,Côte d'Ivoire,PMO - US,Direct Drop,FCA,Air,9-Apr-15,9-Apr-15,ARV,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV),745,22960.9,844,9768.22,23.6
+68553,Vietnam,PMO - US,Direct Drop,EXW,Air,24-Apr-13,24-Apr-13,ARV,HETERO LABS LIMITED,42660,151443,3442,10533.01,187.33
+68779,Vietnam,PMO - US,Direct Drop,EXW,Air,16-Jul-10,16-Jul-10,ARV,Aurobindo Pharma Limited,11004,94084.2,1073,9535.67,202.85
+68949,Zimbabwe,PMO - US,Direct Drop,EXW,Air Charter,14-Jun-14,14-Jun-14,ARV,STRIDES ARCOLAB LIMITED,158000,347600,9832,68350.52,357.33
+69235,South Africa,PMO - US,Direct Drop,DDP,Truck,5-Aug-14,5-Aug-14,ARV,PHARMACY DIRECT,24,850.06,Weight Captured Separately,Freight Included in Commodity Cost,0.87
+69301,Vietnam,PMO - US,Direct Drop,FCA,Air,14-Sep-15,14-Sep-15,ARV,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV),4500,273600,See ASN-33526 (ID#:32150),See ASN-33526 (ID#:32150),322.03
+69922,"Congo, DRC",PMO - US,Direct Drop,EXW,Air,2-Jul-15,2-Jul-15,HRDT,"Trinity Biotech, Plc",77,2464,See ASN-31750 (ID#:19272),See ASN-31750 (ID#:19272),2.9
+69968,South Africa,PMO - US,Direct Drop,DDP,Truck,30-Oct-09,30-Oct-09,ARV,S. BUYS WHOLESALER,90,369.49,Weight Captured Separately,Freight Included in Commodity Cost,0.72
+70207,Vietnam,PMO - US,Direct Drop,EXW,Air,9-Oct-12,9-Oct-12,ARV,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES),12665,118417.75,See ASN-16123 (ID#:20371),See ASN-16123 (ID#:20371),166.02
+70309,Burundi,PMO - US,Direct Drop,EXW,Air,2-Feb-15,2-Feb-15,HRDT,"Orgenics, Ltd",1608,128640,958,15012.16,132.24
+70511,Côte d'Ivoire,PMO - US,Direct Drop,EXW,Air,14-Feb-14,14-Feb-14,ARV,Aurobindo Pharma Limited,827,9097,72,1721.91,9.35
+70531,Haiti,PMO - US,Direct Drop,EXW,Air,14-Aug-13,14-Aug-13,ARV,MICRO LABS LIMITED,15825,34815,See ASN-20434 (ID#:13874),See ASN-20434 (ID#:13874),43.07
+70577,Vietnam,PMO - US,Direct Drop,EXW,Air,23-Dec-10,23-Dec-10,ARV,STRIDES ARCOLAB LIMITED,29847,70140.45,1403,6475.64,151.22
+70614,Uganda,PMO - US,Direct Drop,EXW,Air,29-Apr-13,29-Apr-13,HRDT,"Orgenics, Ltd",3035,242800,1346,32471.83,300.34
+71016,Ghana,PMO - US,Direct Drop,EXW,Air,17-Jul-14,17-Jul-14,ARV,Aurobindo Pharma Limited,38584,60191.04,2773,21807.62,61.88
+71060,South Africa,PMO - US,Direct Drop,DDP,Truck,5-Aug-09,5-Aug-09,ARV,S. BUYS WHOLESALER,250,11850.3,Weight Captured Separately,Freight Included in Commodity Cost,23.23
+72047,South Africa,PMO - US,Direct Drop,DDP,Truck,27-Aug-14,27-Aug-14,ARV,S. BUYS WHOLESALER,1,16.73,Weight Captured Separately,Freight Included in Commodity Cost,0.02
+72425,South Africa,PMO - US,Direct Drop,DDP,Truck,28-Apr-15,28-Apr-15,ARV,PHARMACY DIRECT,2,60.42,Weight Captured Separately,Freight Included in Commodity Cost,0.06
+72698,Vietnam,PMO - US,Direct Drop,EXW,Air,16-Dec-13,16-Dec-13,ARV,Aurobindo Pharma Limited,591,6737.4,36,430.5,8.33
+72922,Tanzania,PMO - US,Direct Drop,EXW,Air,20-Sep-13,20-Sep-13,HRDT,"Standard Diagnostics, Inc.",3781,0,1642,25778.9,0
+73087,Vietnam,PMO - US,Direct Drop,EXW,Air,16-Feb-11,16-Feb-11,ARV,HETERO LABS LIMITED,35000,292250,See ASN-9408 (ID#:39263),See ASN-9408 (ID#:39263),630.09
+73782,Haiti,PMO - US,Direct Drop,EXW,Ocean,13-Aug-15,13-Aug-15,ARV,HETERO LABS LIMITED,65760,434673.6,See ASN-32682 (ID#:38510),See ASN-32682 (ID#:38510),511.61
+74683,Tanzania,PMO - US,Direct Drop,EXW,Air,20-Jun-11,20-Jun-11,HRDT,"Orgenics, Ltd",86,6880,40,1765.86,11.35
+74915,Vietnam,PMO - US,Direct Drop,EXW,Air,22-Jun-11,22-Jun-11,ARV,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES),19930,164422.5,See ASN-11023 (ID#:37963),See ASN-11023 (ID#:37963),271.3
+75336,Vietnam,PMO - US,Direct Drop,EXW,Air,10-Dec-12,10-Dec-12,ARV,Aurobindo Pharma Limited,14119,46592.7,See ASN-17077 (ID#:37031),See ASN-17077 (ID#:37031),65.32
+75422,Zambia,PMO - US,Direct Drop,EXW,Air,20-Jul-14,21-Jul-14,ARV,Aurobindo Pharma Limited,38939,87612.75,3962,20233.34,90.07
+75494,Rwanda,PMO - US,Direct Drop,EXW,Air,15-Mar-13,15-Mar-13,HRDT,"Trinity Biotech, Plc",500,16000,166,3478.5,19.79
+75502,Tanzania,PMO - US,Direct Drop,EXW,Air,28-Jan-14,28-Jan-14,ARV,Aurobindo Pharma Limited,11912,18582.72,802,5740.54,22.99
+75682,Uganda,PMO - US,Direct Drop,DDP,Air,18-May-12,18-May-12,ARV,ASPEN PHARMACARE,252,16783.2,See ASN-14880 (ID#:25423),See ASN-14880 (ID#:25423),23.53
+76541,Dominican Republic,PMO - US,Direct Drop,EXW,Air,11-Apr-14,11-Apr-14,HRDT,"Trinity Biotech, Plc",500,16000,146,790.78,16.45
+76578,South Africa,PMO - US,Direct Drop,DDP,Truck,3-Oct-14,3-Oct-14,ARV,PHARMACY DIRECT,48,4062.91,Weight Captured Separately,Freight Included in Commodity Cost,4.18
+76638,South Africa,PMO - US,Direct Drop,DDP,Truck,29-Aug-14,29-Aug-14,ARV,S. BUYS WHOLESALER,122,3142.69,Weight Captured Separately,Freight Included in Commodity Cost,3.89
+76772,South Africa,PMO - US,Direct Drop,DDP,Truck,6-Feb-14,6-Feb-14,ARV,S. BUYS WHOLESALER,1281,14728.5,Weight Captured Separately,Freight Included in Commodity Cost,18.22
+77068,South Africa,PMO - US,Direct Drop,DDP,Truck,28-Apr-15,28-Apr-15,ARV,PHARMACY DIRECT,7,218.34,Weight Captured Separately,Freight Included in Commodity Cost,0.22
+77519,Vietnam,PMO - US,Direct Drop,EXW,Air,6-Jul-10,6-Jul-10,ARV,Aurobindo Pharma Limited,14952,128736.72,See ASN-7262 (ID#:25201),See ASN-7262 (ID#:25201),252.32
+77964,Nigeria,PMO - US,Direct Drop,EXW,Air,5-May-10,18-Jun-10,HRDT,"Orgenics, Ltd",2334,186720,1130,21654.06,402.57
+78087,Cameroon,PMO - US,Direct Drop,EXW,Air,28-Oct-11,28-Oct-11,HRDT,Orasure Technologies Inc.,20,7000,48,1222.56,11.55
+78198,Côte d'Ivoire,PMO - US,Direct Drop,FCA,Air,29-Nov-13,29-Nov-13,ARV,ABBVIE LOGISTICS (FORMERLY ABBOTT LOGISTICS BV),3000,20550,387,6020.48,25.42
+78526,Cameroon,PMO - US,Direct Drop,EXW,Air,2-Dec-12,2-Dec-12,ARV,CIPLA LIMITED,62219,520773.03,8297,60840.32,730.12
+79236,Vietnam,PMO - US,Direct Drop,EXW,Air,30-Jul-15,2-Aug-15,ARV,MYLAN LABORATORIES LTD (FORMERLY MATRIX LABORATORIES),12816,103809.6,Weight Captured Separately,Invoiced Separately,122.18
+80216,South Africa,PMO - US,Direct Drop,DDP,Truck,28-Nov-14,28-Nov-14,ARV,PHARMACY DIRECT,7,99.53,Weight Captured Separately,Freight Included in Commodity Cost,0.1
+81011,South Africa,PMO - US,Direct Drop,DDP,Truck,17-Feb-14,17-Feb-14,ARV,PHARMACY DIRECT,2500,47371.85,Weight Captured Separately,Freight Included in Commodity Cost,58.6
+81450,Vietnam,PMO - US,Direct Drop,EXW,Air,2-Apr-13,2-Apr-13,ARV,HETERO LABS LIMITED,293,3779.7,See ASN-18664 (ID#:19406),See ASN-18664 (ID#:19406),4.68
+81990,South Africa,PMO - US,Direct Drop,DDP,Truck,27-Aug-14,27-Aug-14,ARV,S. BUYS WHOLESALER,16,539.58,Weight Captured Separately,Freight Included in Commodity Cost,0.67
+82203,Haiti,PMO - US,Direct Drop,FCA,Air,11-Apr-13,11-Apr-13,ARV,LAWRENCE LABORATORIES (SUBSIDIARY OF BRISTOL MYERS SQUIBB),98,1233.82,22,817.99,1.53
+82289,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,5-Feb-10,23-Jan-10,ARV,SCMS from RDC,30060,337273.2,3508,5254.1,661.06
+82294,Mozambique,PMO - US,From RDC,N/A - From RDC,Truck,19-Apr-10,14-Apr-10,ARV,SCMS from RDC,25020,188400.6,1387,Freight Included in Commodity Cost,369.27
+82332,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,9-Jul-10,5-Jul-10,ARV,SCMS from RDC,3872,7085.76,1438,5121.68,15.28
+82335,Ethiopia,PMO - US,From RDC,N/A - From RDC,Air,15-Jul-10,8-Jul-10,ARV,SCMS from RDC,2000,14420,88,755.64,31.09
+82338,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,15-Jul-10,28-Jun-10,ARV,SCMS from RDC,7400,147408,668,Freight Included in Commodity Cost,317.81
+82355,Guyana,PMO - US,From RDC,N/A - From RDC,Air,23-Nov-10,13-Nov-10,ARV,SCMS from RDC,336,2593.92,89,1221.83,5.59
+82365,Ethiopia,PMO - US,From RDC,N/A - From RDC,Air,21-Jan-11,12-Jan-11,ARV,SCMS from RDC,3000,6060,1190,6770.6,10
+82370,Uganda,PMO - US,From RDC,N/A - From RDC,Truck,28-Feb-11,22-Mar-11,ARV,SCMS from RDC,117367,1316857.74,17496,104604.06,2839.15
+82383,Zimbabwe,PMO - US,From RDC,N/A - From RDC,Truck,31-May-11,30-Jun-11,ARV,SCMS from RDC,6392,27741.28,571,4428.06,59.81
+82412,Tanzania,PMO - US,From RDC,N/A - From RDC,Air,29-Nov-11,29-Nov-11,ARV,SCMS from RDC,4163,82926.96,483,2367.4,136.83
+82438,"Congo, DRC",PMO - US,From RDC,N/A - From RDC,Air,10-Feb-12,14-Feb-12,ARV,SCMS from RDC,341,879.78,See DN-2500 (ID#:82436),See DN-2500 (ID#:82436),1.23
+82461,Rwanda,PMO - US,From RDC,N/A - From RDC,Air,12-Mar-12,5-Mar-12,HRDT,SCMS from RDC,1000,32000,334,3494.5,44.86
+82500,Mozambique,PMO - US,From RDC,N/A - From RDC,Truck,30-Nov-12,29-Oct-12,ARV,SCMS from RDC,7150,15015,2778,19730.62,21.05
+82512,Rwanda,PMO - US,From RDC,N/A - From RDC,Air,19-Oct-12,18-Oct-12,ARV,SCMS from RDC,36390,201600.6,3863,23249.47,282.64
+82531,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,4-Dec-12,4-Dec-12,ARV,SCMS from RDC,16870,40825.4,7973,51090,57.24
+82550,Zimbabwe,PMO - US,From RDC,N/A - From RDC,Truck,15-Mar-13,14-Mar-13,ARV,SCMS from RDC,20160,244137.6,2268,9405.81,302
+82574,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,21-May-13,6-May-13,ARV,SCMS from RDC,57227,129333.02,4844,21591.1,159.98
+82622,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Truck,29-Nov-13,10-Dec-13,ARV,SCMS from RDC,1784,37464,475,3332.73,46.34
+82623,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Truck,10-Dec-13,10-Dec-13,ARV,SCMS from RDC,11000,15950,3930,9378.14,19.73
+82631,Rwanda,PMO - US,From RDC,N/A - From RDC,Truck,31-Jan-14,10-Jan-14,ARV,SCMS from RDC,16000,112000,1412,20049.08,138.54
+82636,Zimbabwe,PMO - US,From RDC,N/A - From RDC,Truck,31-Jan-14,10-Feb-14,ARV,SCMS from RDC,115211,432041.25,6428,15847.19,534.44
+82662,Uganda,PMO - US,From RDC,N/A - From RDC,Truck,31-Mar-14,18-Apr-14,ARV,SCMS from RDC,21764,49186.64,2091,Freight Included in Commodity Cost,50.56
+82687,Zambia,PMO - US,From RDC,N/A - From RDC,Truck,30-Sep-14,2-Oct-14,ARV,SCMS from RDC,60000,237000,2484,3613.05,243.64
+82693,"Congo, DRC",PMO - US,From RDC,N/A - From RDC,Air,22-Sep-14,30-Sep-14,ARV,SCMS from RDC,7480,60662.8,1278,12197.44,62.36
+82708,"Congo, DRC",PMO - US,From RDC,N/A - From RDC,Air,13-Aug-14,24-Sep-14,ARV,SCMS from RDC,980,1705.2,See DN-3843 (ID#:82707),See DN-3843 (ID#:82707),1.75
+82762,Guyana,PMO - US,From RDC,N/A - From RDC,Air,30-Jan-15,6-Jan-15,ARV,SCMS from RDC,62,687.58,6,865.15,0.81
+82849,Haiti,PMO - US,From RDC,N/A - From RDC,Air,9-Dec-09,1-Dec-09,ARV,SCMS from RDC,225,4819.5,306,4030.02,10.39
+82856,Sudan,PMO - US,From RDC,N/A - From RDC,Air,30-Nov-09,22-Nov-09,HRDT,SCMS from RDC,1250,40000,Weight Captured Separately,Invoiced Separately,78.4
+82872,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,19-Apr-10,31-Mar-10,ARV,SCMS from RDC,1500,11250,120,Freight Included in Commodity Cost,24.26
+82889,Haiti,PMO - US,From RDC,N/A - From RDC,Air,30-Jun-10,9-Jun-10,ARV,SCMS from RDC,480,6528,390,6438.38,14.07
+82934,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,16-Feb-11,22-Feb-11,ARV,SCMS from RDC,12240,88250.4,671,8758.36,190.27
+82947,Ethiopia,PMO - US,From RDC,N/A - From RDC,Air,10-May-11,18-May-11,ARV,SCMS from RDC,6872,89336,577,2143.5,147.4
+82955,Mozambique,PMO - US,From RDC,N/A - From RDC,Truck,10-Aug-11,4-Aug-11,ARV,SCMS from RDC,2800,7224,161,5491.01,11.92
+82972,Zimbabwe,PMO - US,From RDC,N/A - From RDC,Truck,30-Sep-11,23-Sep-11,ARV,SCMS from RDC,36,396,See DN-2318 (ID#:82971),See DN-2318 (ID#:82971),0.85
+83009,Mozambique,PMO - US,From RDC,N/A - From RDC,Truck,30-Mar-12,8-Mar-12,ARV,SCMS from RDC,15600,175032,27345,20994.62,288.8
+83013,Tanzania,PMO - US,From RDC,N/A - From RDC,Truck,23-Mar-12,12-Mar-12,ARV,SCMS from RDC,17030,574592.2,3508,1698.83,948.08
+83021,Burundi,PMO - US,From RDC,N/A - From RDC,Air,26-Apr-12,4-May-12,ARV,SCMS from RDC,15,44.85,5256,9506,0.06
+83026,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Truck,16-Apr-12,11-Apr-12,ARV,SCMS from RDC,1825,20075,119,3159.12,33.12
+83045,"Congo, DRC",PMO - US,From RDC,N/A - From RDC,Air,11-Sep-12,11-Sep-12,ARV,SCMS from RDC,600,17808,895,6061.4,24.97
+83069,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,31-Aug-12,14-Aug-12,ARV,SCMS from RDC,25000,134000,5897,18461.22,187.87
+83096,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,4-Dec-12,4-Dec-12,ARV,SCMS from RDC,36000,87120,See DN-2946 (ID#:82531),See DN-2946 (ID#:82531),122.14
+83110,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,6-Mar-13,28-Feb-13,ARV,SCMS from RDC,8300,50381,760,4880.14,62.32
+83115,Tanzania,PMO - US,From RDC,N/A - From RDC,Truck,1-Apr-13,15-Mar-13,ARV,SCMS from RDC,1773,7162.92,116,2035.84,10.04
+83138,Mozambique,PMO - US,From RDC,N/A - From RDC,Truck,30-Aug-13,31-Jul-13,ARV,SCMS from RDC,3400,47464,315,1981.6,58.71
+83147,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,4-Sep-13,23-Jul-13,ARV,SCMS from RDC,9377,37508,485,Freight Included in Commodity Cost,46.4
+83155,Tanzania,PMO - US,From RDC,N/A - From RDC,Truck,15-Oct-13,10-Sep-13,ARV,SCMS from RDC,26000,152620,3888,8057.19,188.79
+83183,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Truck,28-Nov-13,2-Dec-13,ARV,SCMS from RDC,1700,3791,75,1556.99,4.69
+83200,Uganda,PMO - US,From RDC,N/A - From RDC,Truck,28-Feb-14,30-Jan-14,ARV,SCMS from RDC,15000,19500,2978,5458.46,20.05
+83264,Zimbabwe,PMO - US,From RDC,N/A - From RDC,Truck,30-Sep-14,29-Jun-14,ARV,SCMS from RDC,120000,261600,See DN-3825 (ID#:82702),See DN-3825 (ID#:82702),268.92
+83340,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,30-Jun-15,2-Jun-15,ARV,SCMS from RDC,177285,1368640.2,41904,84944.83,1406.96
+83425,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,31-May-10,18-May-10,ARV,SCMS from RDC,20000,53200,1098,9736.1,114.7
+83435,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,30-Jun-10,21-Jun-10,ARV,SCMS from RDC,50000,561000,5997,8379.98,1209.52
+83445,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,31-Aug-10,17-Aug-10,ARV,SCMS from RDC,20000,224400,2406,6147.18,483.81
+83465,Zambia,PMO - US,From RDC,N/A - From RDC,Truck,31-Dec-10,25-Nov-10,ARV,SCMS from RDC,56430,306414.9,15358,16606.55,660.63
+83475,Haiti,PMO - US,From RDC,N/A - From RDC,Air,20-Dec-10,5-Jan-11,ARV,SCMS from RDC,2583,12501.72,See DN-2073 (ID#:82362),See DN-2073 (ID#:82362),26.95
+83506,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,15-Jun-11,6-Jul-11,ARV,SCMS from RDC,206853,2320890.66,29353,13398.06,3829.47
+83517,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,22-Jul-11,22-Jul-11,ARV,SCMS from RDC,3846,7499.7,Weight Captured Separately,Invoiced Separately,16.17
+83519,Zambia,PMO - US,From RDC,N/A - From RDC,Truck,1-Sep-11,15-Aug-11,ARV,SCMS from RDC,60000,1195200,See DN-2299 (ID#:82966),See DN-2299 (ID#:82966),1972.08
+83552,Tanzania,PMO - US,From RDC,N/A - From RDC,Truck,29-Feb-12,5-Feb-12,ARV,SCMS from RDC,65000,274300,Weight Captured Separately,Freight Included in Commodity Cost,452.6
+83580,Uganda,PMO - US,From RDC,N/A - From RDC,Truck,16-May-12,27-Mar-12,ARV,SCMS from RDC,71568,787248,11441,55175.61,1298.96
+83652,Zimbabwe,PMO - US,From RDC,N/A - From RDC,Truck,21-Feb-13,4-Feb-13,ARV,SCMS from RDC,62500,121875,23176,17308.69,150.76
+83670,Haiti,PMO - US,From RDC,N/A - From RDC,Air,23-Apr-13,2-Apr-13,ARV,SCMS from RDC,22000,266420,2435,25984.75,329.56
+83695,Tanzania,PMO - US,From RDC,N/A - From RDC,Truck,23-Aug-13,18-Jun-13,ARV,SCMS from RDC,10347,134097.12,1064,4203,165.88
+83707,Uganda,PMO - US,From RDC,N/A - From RDC,Air,27-Sep-13,27-Sep-13,ARV,SCMS from RDC,65615,308390.5,See DN-3263 (ID#:83150),See DN-3263 (ID#:83150),381.48
+83810,Uganda,PMO - US,From RDC,N/A - From RDC,Truck,30-Jun-14,20-Jun-14,ARV,SCMS from RDC,45000,58500,9014,52211.42,60.14
+83822,Guyana,PMO - US,From RDC,N/A - From RDC,Air,30-Sep-14,29-Aug-14,ARV,SCMS from RDC,129,210.27,253,3519.7,0.22
+83827,South Sudan,PMO - US,From RDC,N/A - From RDC,Air,1-Sep-14,1-Sep-14,ARV,SCMS from RDC,1016,9448.8,See DN-3842 (ID#:82706),See DN-3842 (ID#:82706),9.71
+83932,Rwanda,PMO - US,From RDC,N/A - From RDC,Air,8-Sep-15,26-Aug-15,ARV,SCMS from RDC,3408,12098.4,Weight Captured Separately,Invoiced Separately,14.24
+83951,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,30-Oct-09,20-Oct-09,ARV,SCMS from RDC,63,441,See DN-1452 (ID#:82272),See DN-1452 (ID#:82272),0.86
+83959,Zambia,PMO - US,From RDC,N/A - From RDC,Truck,15-Nov-09,13-Nov-09,ARV,SCMS from RDC,61059,352921.02,4305,9935.88,691.73
+84056,Uganda,PMO - US,From RDC,N/A - From RDC,Truck,7-Feb-11,14-Jan-11,ARV,SCMS from RDC,69202,776446.44,9299,54009.25,1674.02
+84058,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,21-Feb-11,16-Feb-11,ARV,SCMS from RDC,6700,15611,426,43548,33.66
+84082,Zambia,PMO - US,From RDC,N/A - From RDC,Truck,14-Apr-11,20-May-11,ARV,SCMS from RDC,54869,127844.77,2630,3402.23,210.94
+84103,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,22-Jul-11,22-Jul-11,ARV,SCMS from RDC,1571,35347.5,151,3545.1,58.32
+84119,Zambia,PMO - US,From RDC,N/A - From RDC,Truck,10-Dec-11,9-Dec-11,ARV,SCMS from RDC,108,271.08,See DN-2396 (ID#:84117),See DN-2396 (ID#:84117),0.45
+84130,"Congo, DRC",PMO - US,From RDC,N/A - From RDC,Air,16-Mar-12,14-Feb-12,ARV,SCMS from RDC,26,67.08,See DN-2492 (ID#:82999),See DN-2492 (ID#:82999),0.09
+84146,Tanzania,PMO - US,From RDC,N/A - From RDC,Truck,30-Mar-12,12-Mar-12,ARV,SCMS from RDC,15003,219493.89,See DN-2544 (ID#:84145),See DN-2544 (ID#:84145),362.16
+84159,Rwanda,PMO - US,From RDC,N/A - From RDC,Air,9-Apr-12,29-Mar-12,ARV,SCMS from RDC,1489,18612.5,557,5044.26,26.09
+84167,Uganda,PMO - US,From RDC,N/A - From RDC,Truck,3-Jul-12,18-May-12,ARV,SCMS from RDC,2000,15560,See DN-2643 (ID#:82471),See DN-2643 (ID#:82471),21.82
+84232,Uganda,PMO - US,From RDC,N/A - From RDC,Truck,8-Mar-13,7-Mar-13,ARV,SCMS from RDC,42717,366511.86,5732,25118.88,453.38
+84244,Tanzania,PMO - US,From RDC,N/A - From RDC,Truck,31-May-13,14-May-13,ARV,SCMS from RDC,11606,26693.8,See DN-3101 (ID#:83672),See DN-3101 (ID#:83672),33.02
+84253,Zimbabwe,PMO - US,From RDC,N/A - From RDC,Truck,6-May-13,29-Apr-13,ARV,SCMS from RDC,2014,9465.8,See DN-3131 (ID#:83136),See DN-3131 (ID#:83136),11.71
+84260,Tanzania,PMO - US,From RDC,N/A - From RDC,Truck,23-Aug-13,14-May-13,ARV,SCMS from RDC,12917,29709.1,2461,3592.8,36.75
+84342,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,28-Mar-14,26-Mar-14,ARV,SCMS from RDC,2867,6020.7,5752,18607.76,7.45
+84376,Zambia,PMO - US,From RDC,N/A - From RDC,Truck,29-Aug-14,23-Sep-14,ARV,SCMS from RDC,17801,82418.63,1667,1966.09,84.73
+84445,Uganda,PMO - US,From RDC,N/A - From RDC,Air,17-Feb-15,9-Feb-15,ARV,SCMS from RDC,74896,163273.28,7183,41735,192.17
+84456,Zimbabwe,PMO - US,From RDC,N/A - From RDC,Truck,31-Mar-15,17-Mar-15,ARV,SCMS from RDC,6180,24411,See DN-4159 (ID#:83316),See DN-4159 (ID#:83316),25.09
+84468,Zambia,PMO - US,From RDC,N/A - From RDC,Truck,29-May-15,15-May-15,ARV,SCMS from RDC,43000,412800,68951,80039.1,424.36
+84472,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,30-Jun-15,15-May-15,ARV,SCMS from RDC,112000,403200,6295,16941,414.49
+84473,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,30-Jun-15,15-May-15,ARV,SCMS from RDC,1220,6502.6,See DN-4278 (ID#:83338),See DN-4278 (ID#:83338),6.68
+84514,Zimbabwe,PMO - US,From RDC,N/A - From RDC,Truck,18-Dec-09,7-Dec-09,ARV,SCMS from RDC,76000,506160,8280,15328.58,992.07
+84536,Haiti,PMO - US,From RDC,N/A - From RDC,Air,16-Mar-10,15-Mar-10,ARV,SCMS from RDC,1628,3093.2,622,13122.39,6.67
+84545,Uganda,PMO - US,From RDC,N/A - From RDC,Truck,7-Apr-10,25-Mar-10,ARV,SCMS from RDC,4500,24075,350,1854,51.91
+84565,Haiti,PMO - US,From RDC,N/A - From RDC,Air,19-May-10,19-May-10,ARV,SCMS from RDC,34080,161880,3318,23890.83,349.01
+84580,Mozambique,PMO - US,From RDC,N/A - From RDC,Truck,31-Aug-10,18-Aug-10,ARV,SCMS from RDC,30630,175509.9,See DN-1962 (ID#:83448),See DN-1962 (ID#:83448),378.4
+84613,Zambia,PMO - US,From RDC,N/A - From RDC,Truck,1-Apr-11,13-Jan-11,ARV,SCMS from RDC,12080,28146.4,503,2355.79,60.68
+84618,Haiti,PMO - US,From RDC,N/A - From RDC,Air,28-Feb-11,14-Feb-11,ARV,SCMS from RDC,5980,13933.4,See DN-2113 (ID#:82937),See DN-2113 (ID#:82937),30.04
+84629,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,31-Mar-11,29-Mar-11,ARV,SCMS from RDC,99957,1121517.54,See DN-2137 (ID#:83490),See DN-2137 (ID#:83490),2417.99
+84641,Zimbabwe,PMO - US,From RDC,N/A - From RDC,Truck,31-Mar-11,20-May-11,ARV,SCMS from RDC,22074,122731.44,See DN-2181 (ID#:84640),See DN-2181 (ID#:84640),264.61
+84654,Mozambique,PMO - US,From RDC,N/A - From RDC,Truck,10-Aug-11,4-Aug-11,ARV,SCMS from RDC,14000,27300,14413,5491.01,45.04
+84701,"Congo, DRC",PMO - US,From RDC,N/A - From RDC,Air,16-Mar-12,14-Feb-12,ARV,SCMS from RDC,680,7480,See DN-2499 (ID#:83004),See DN-2499 (ID#:83004),10.49
+84712,Burundi,PMO - US,From RDC,N/A - From RDC,Air,26-Apr-12,4-May-12,ARV,SCMS from RDC,27000,111240,See DN-2594 (ID#:83021),See DN-2594 (ID#:83021),155.96
+84722,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,20-Jun-12,30-Apr-12,ARV,SCMS from RDC,140273,777112.42,11734,27441.22,1089.51
+84759,Tanzania,PMO - US,From RDC,N/A - From RDC,Truck,30-Nov-12,31-Oct-12,ARV,SCMS from RDC,13784,178640.64,See DN-2883 (ID#:83630),See DN-2883 (ID#:83630),250.45
+84766,Uganda,PMO - US,From RDC,N/A - From RDC,Air,20-Dec-12,28-Nov-12,ARV,SCMS from RDC,2067,26788.32,220,1616.45,37.56
+84781,Zimbabwe,PMO - US,From RDC,N/A - From RDC,Truck,11-Feb-13,11-Feb-13,ARV,SCMS from RDC,3600,26172,See DN-2989 (ID#:84216),See DN-2989 (ID#:84216),36.69
+84844,Mozambique,PMO - US,From RDC,N/A - From RDC,Truck,13-Nov-13,13-Nov-13,ARV,SCMS from RDC,43680,285667.2,6535,5950.16,353.37
+84848,Uganda,PMO - US,From RDC,N/A - From RDC,Truck,12-Sep-13,16-Oct-13,ARV,SCMS from RDC,2880,33004.8,See DN-3296 (ID#:83156),See DN-3296 (ID#:83156),40.83
+84868,Rwanda,PMO - US,From RDC,N/A - From RDC,Truck,31-Jan-14,23-Dec-13,ARV,SCMS from RDC,6816,58004.16,See DN-3421 (ID#:82617),See DN-3421 (ID#:82617),71.75
+84875,Tanzania,PMO - US,From RDC,N/A - From RDC,Truck,31-Dec-13,25-Feb-14,ARV,SCMS from RDC,7894,33944.2,See DN-3458 (ID#:83196),See DN-3458 (ID#:83196),41.99
+84901,"Congo, DRC",PMO - US,From RDC,N/A - From RDC,Air,30-May-14,19-May-14,ARV,SCMS from RDC,630,1171.8,See DN-3561 (ID#:82654),See DN-3561 (ID#:82654),1.2
+84908,Haiti,PMO - US,From RDC,N/A - From RDC,Air,30-Mar-14,24-Mar-14,ARV,SCMS from RDC,25000,83250,See DN-3586 (ID#:83224),See DN-3586 (ID#:83224),85.58
+84913,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,15-Apr-14,17-Apr-14,ARV,SCMS from RDC,15826,299111.4,3814,29674.92,370
+84929,Rwanda,PMO - US,From RDC,N/A - From RDC,Truck,30-May-14,3-Jul-14,ARV,SCMS from RDC,30666,67771.86,1878,11085.83,83.83
+84931,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,30-Jun-14,9-May-14,ARV,SCMS from RDC,10534,97966.2,2,45180.62,100.71
+84940,Tanzania,PMO - US,From RDC,N/A - From RDC,Truck,30-Jun-14,24-Jun-14,ARV,SCMS from RDC,14758,278926.2,3030,2994.62,345.03
+84982,Guyana,PMO - US,From RDC,N/A - From RDC,Air,30-Sep-14,31-Oct-14,ARV,SCMS from RDC,100,838,44,863.24,0.86
+85022,Zambia,PMO - US,From RDC,N/A - From RDC,Truck,15-May-15,25-May-15,ARV,SCMS from RDC,108856,339630.72,6431,43219.06,399.75
+85026,Uganda,PMO - US,From RDC,N/A - From RDC,Truck,30-Apr-15,22-Apr-15,ARV,SCMS from RDC,13549,62189.91,1354,Freight Included in Commodity Cost,63.93
+85045,Zambia,PMO - US,From RDC,N/A - From RDC,Truck,15-Aug-15,25-Aug-15,ARV,SCMS from RDC,89575,195273.5,Weight Captured Separately,Freight Included in Commodity Cost,200.74
+85047,Uganda,PMO - US,From RDC,N/A - From RDC,Truck,14-Aug-15,8-Aug-15,ARV,SCMS from RDC,8452,157545.28,See DN-4325 (ID#:82815),See DN-4325 (ID#:82815),185.43
+85076,Uganda,PMO - US,From RDC,N/A - From RDC,Air,30-Nov-09,2-Dec-09,ARV,SCMS from RDC,5000,28900,907,9044.65,56.64
+85079,Haiti,PMO - US,From RDC,N/A - From RDC,Air,25-Dec-09,21-Dec-09,ARV,SCMS from RDC,572,1281.28,33,1062.95,2.76
+85104,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,31-May-10,18-May-10,ARV,SCMS from RDC,3500,16625,309,9736.1,35.84
+85106,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,31-May-10,18-May-10,ARV,SCMS from RDC,250,6875,42,9736.1,14.82
+85132,Zimbabwe,PMO - US,From RDC,N/A - From RDC,Air,30-Jul-10,22-Jul-10,ARV,SCMS from RDC,2100,12033,See DN-1948 (ID#:82906),See DN-1948 (ID#:82906),25.94
+85136,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,9-Aug-10,17-Aug-10,ARV,SCMS from RDC,3000,35250,270,6147.18,76
+85191,Ethiopia,PMO - US,From RDC,N/A - From RDC,Air,21-Jun-11,1-Jun-11,ARV,SCMS from RDC,10158,42866.76,Weight Captured Separately,Invoiced Separately,70.73
+85194,Mozambique,PMO - US,From RDC,N/A - From RDC,Truck,31-Aug-11,30-Aug-11,ARV,SCMS from RDC,420,588,36,843.36,0.97
+85200,Zimbabwe,PMO - US,From RDC,N/A - From RDC,Truck,30-Sep-11,7-Oct-11,ARV,SCMS from RDC,9226,49635.88,See DN-2343 (ID#:82977),See DN-2343 (ID#:82977),81.9
+85217,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Truck,6-Feb-12,6-Feb-12,ARV,SCMS from RDC,13590,95401.8,See DN-2459 (ID#:82424),See DN-2459 (ID#:82424),157.41
+85222,"Congo, DRC",PMO - US,From RDC,N/A - From RDC,Air,16-Mar-12,14-Feb-12,ARV,SCMS from RDC,17,248.71,See DN-2496 (ID#:82434),See DN-2496 (ID#:82434),0.35
+85228,"Congo, DRC",PMO - US,From RDC,N/A - From RDC,Air,16-Mar-12,13-Apr-12,ARV,SCMS from RDC,151,294.45,See DN-2509 (ID#:82441),See DN-2509 (ID#:82441),0.41
+85257,Dominican Republic,PMO - US,From RDC,N/A - From RDC,Air,21-May-12,4-May-12,ARV,SCMS from RDC,1005,2341.65,544,4392.94,3.28
+85259,Libya,PMO - US,From RDC,N/A - From RDC,Air,23-May-12,23-May-12,ARV,SCMS from RDC,368,2024,See DN-2641 (ID#:83029),See DN-2641 (ID#:83029),2.84
+85288,Rwanda,PMO - US,From RDC,N/A - From RDC,Air,31-Oct-12,6-Aug-12,ARV,SCMS from RDC,7541,223816.88,2003,32401.62,313.79
+85321,Mozambique,PMO - US,From RDC,N/A - From RDC,Truck,11-Jan-13,11-Jan-13,ARV,SCMS from RDC,84875,816497.5,18031,7433.02,1144.73
+85323,"Congo, DRC",PMO - US,From RDC,N/A - From RDC,Air,11-Sep-13,11-Sep-13,ARV,SCMS from RDC,155,2008.8,See DN-2981 (ID#:82538),See DN-2981 (ID#:82538),2.48
+85330,Mozambique,PMO - US,From RDC,N/A - From RDC,Truck,1-Apr-13,22-Mar-13,ARV,SCMS from RDC,1458,2901.42,See DN-3012 (ID#:83107),See DN-3012 (ID#:83107),3.59
+85337,Haiti,PMO - US,From RDC,N/A - From RDC,Air,9-Apr-13,14-Mar-13,ARV,SCMS from RDC,53220,386909.4,See DN-3015 (ID#:82554),See DN-3015 (ID#:82554),478.61
+85348,Guyana,PMO - US,From RDC,N/A - From RDC,Air,18-Apr-13,19-Apr-13,ARV,SCMS from RDC,397,833.7,See DN-3099 (ID#:82566),See DN-3099 (ID#:82566),1.03
+85402,Guyana,PMO - US,From RDC,N/A - From RDC,Air,30-Sep-13,4-Oct-13,ARV,SCMS from RDC,160,336,See DN-3331 (ID#:82603),See DN-3331 (ID#:82603),0.42
+85465,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,30-Apr-14,12-May-14,ARV,SCMS from RDC,24765,200844.15,2666,11186.09,248.44
+85500,Rwanda,PMO - US,From RDC,N/A - From RDC,Truck,30-Sep-14,16-Jul-14,ARV,SCMS from RDC,1419,6385.5,71,961.06,6.56
+85539,Zimbabwe,PMO - US,From RDC,N/A - From RDC,Truck,31-Jan-15,30-Oct-14,ARV,SCMS from RDC,6,0,See DN-3974 (ID#:82745),See DN-3974 (ID#:82745),0
+85594,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Truck,19-Jun-15,8-Jun-15,ARV,SCMS from RDC,45204,141036.48,See DN-4255 (ID#:83911),See DN-4255 (ID#:83911),166
+85636,Haiti,PMO - US,From RDC,N/A - From RDC,Air,2-Dec-09,30-Nov-09,ARV,SCMS from RDC,588,2940,See DN-1531 (ID#:83965),See DN-1531 (ID#:83965),6.34
+85641,Zambia,PMO - US,From RDC,N/A - From RDC,Truck,15-Jan-10,26-Nov-09,ARV,SCMS from RDC,6714,38806.92,574,5837.94,76.06
+85648,Uganda,PMO - US,From RDC,N/A - From RDC,Air,25-Feb-10,15-Jan-10,ARV,SCMS from RDC,6985,17043.4,336,2528.69,33.41
+85661,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,19-Apr-10,31-Mar-10,ARV,SCMS from RDC,5000,58750,404,Freight Included in Commodity Cost,126.66
+85673,Haiti,PMO - US,From RDC,N/A - From RDC,Air,19-May-10,19-May-10,ARV,SCMS from RDC,6576,31236,See DN-1833 (ID#:84565),See DN-1833 (ID#:84565),67.34
+85699,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,31-Aug-10,17-Aug-10,ARV,SCMS from RDC,2300,37812,336,6147.18,81.52
+85717,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Truck,28-Oct-10,23-Nov-10,ARV,SCMS from RDC,1764,3951.36,See DN-2033 (ID#:82922),See DN-2033 (ID#:82922),8.52
+85750,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,30-Jun-11,7-Jun-11,ARV,SCMS from RDC,5220,103982.4,See DN-2161 (ID#:84639),See DN-2161 (ID#:84639),171.57
+85773,Haiti,PMO - US,From RDC,N/A - From RDC,Air,19-Jul-11,28-Jun-11,ARV,SCMS from RDC,1500,7140,See DN-2263 (ID#:82959),See DN-2263 (ID#:82959),11.78
+85789,Uganda,PMO - US,From RDC,N/A - From RDC,Truck,30-Sep-11,26-Sep-11,ARV,SCMS from RDC,5000,41150,607,4911.39,67.9
+85826,Zambia,PMO - US,From RDC,N/A - From RDC,Truck,27-Apr-12,17-Feb-12,ARV,SCMS from RDC,113614,468089.68,See DN-2532 (ID#:82448),See DN-2532 (ID#:82448),656.26
+85827,Haiti,PMO - US,From RDC,N/A - From RDC,Air,2-Mar-12,12-Mar-12,ARV,SCMS from RDC,1680,3763.2,See DN-2535 (ID#:83011),See DN-2535 (ID#:83011),5.28
+85834,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,20-Jun-12,16-Feb-12,ARV,SCMS from RDC,7736,18024.88,See DN-2567 (ID#:85241),See DN-2567 (ID#:85241),25.27
+85835,Uganda,PMO - US,From RDC,N/A - From RDC,Truck,30-Mar-12,27-Feb-12,ARV,SCMS from RDC,4398,30873.96,224,1933.3,50.94
+85850,Zambia,PMO - US,From RDC,N/A - From RDC,Truck,15-May-12,16-Apr-12,ARV,SCMS from RDC,150000,2509500,17001,8510.81,4140.68
+85870,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,20-Jun-12,3-Jun-12,ARV,SCMS from RDC,22100,51493,See DN-2706 (ID#:85272),See DN-2706 (ID#:85272),72.19
+85876,Uganda,PMO - US,From RDC,N/A - From RDC,Truck,5-Sep-12,30-Jul-12,ARV,SCMS from RDC,4879,47862.99,637,5081.05,67.1
+85887,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,20-Aug-12,14-Aug-12,ARV,SCMS from RDC,17497,512837.07,4898,18461.22,719
+85924,Uganda,PMO - US,From RDC,N/A - From RDC,Air,2-Feb-13,2-Feb-13,ARV,SCMS from RDC,3235,31120.7,See DN-2952 (ID#:82537),See DN-2952 (ID#:82537),43.63
+85926,Tanzania,PMO - US,From RDC,N/A - From RDC,Truck,11-Mar-13,18-Feb-13,ARV,SCMS from RDC,65379,895038.51,7385,Freight Included in Commodity Cost,1254.84
+85931,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,11-Feb-13,11-Feb-13,ARV,SCMS from RDC,44383,322664.41,See DN-2997 (ID#:85328),See DN-2997 (ID#:85328),452.38
+85975,Mozambique,PMO - US,From RDC,N/A - From RDC,Truck,31-Jul-13,26-Jul-13,ARV,SCMS from RDC,5320,34101.2,273,5496.08,42.18
+85981,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Truck,31-Jul-13,6-Aug-13,ARV,SCMS from RDC,2000,4200,See DN-3216 (ID#:83701),See DN-3216 (ID#:83701),5.2
+85987,Uganda,PMO - US,From RDC,N/A - From RDC,Air,2-Sep-13,2-Sep-13,ARV,SCMS from RDC,14010,120205.8,See DN-3271 (ID#:85394),See DN-3271 (ID#:85394),148.69
+85994,Tanzania,PMO - US,From RDC,N/A - From RDC,Truck,25-Oct-13,1-Oct-13,ARV,SCMS from RDC,926,1759.4,See DN-3300 (ID#:82601),See DN-3300 (ID#:82601),2.18
+86020,Guyana,PMO - US,From RDC,N/A - From RDC,Air,31-Dec-13,2-Dec-13,ARV,SCMS from RDC,1490,30127.8,See DN-3425 (ID#:82618),See DN-3425 (ID#:82618),37.27
+86028,Zimbabwe,PMO - US,From RDC,N/A - From RDC,Truck,31-Jan-14,13-Jan-14,ARV,SCMS from RDC,241,2050.91,64,7300,2.54
+86031,Rwanda,PMO - US,From RDC,N/A - From RDC,Truck,31-Jan-14,3-Feb-14,ARV,SCMS from RDC,26540,219220.4,See DN-3497 (ID#:82640),See DN-3497 (ID#:82640),271.18
+86065,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,31-Mar-14,14-Apr-14,ARV,SCMS from RDC,519,1115.85,See DN-3601 (ID#:85453),See DN-3601 (ID#:85453),1.38
+86068,Zambia,PMO - US,From RDC,N/A - From RDC,Air,19-May-14,19-May-14,ARV,SCMS from RDC,11209,145268.64,1143,1876.35,179.7
+86173,Zimbabwe,PMO - US,From RDC,N/A - From RDC,Truck,16-Mar-15,17-Mar-15,ARV,SCMS from RDC,20000,130400,1790,2042.6,153.48
+86266,Uganda,PMO - US,From RDC,N/A - From RDC,Air,19-Mar-10,26-Feb-10,ARV,SCMS from RDC,744,5602.32,41,1152.14,10.98
+86267,Uganda,PMO - US,From RDC,N/A - From RDC,Air,20-May-10,23-Dec-09,ARV,SCMS from RDC,6,45.18,Weight Captured Separately,Invoiced Separately,0.1
+86290,Tanzania,PMO - US,From RDC,N/A - From RDC,Air,21-Jul-10,21-Apr-10,ARV,SCMS from RDC,3319,9060.87,699,3952.34,19.54
+86294,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,31-May-10,18-May-10,ARV,SCMS from RDC,12240,58140,1082,9736.1,125.35
+86300,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,31-May-10,18-May-10,ARV,SCMS from RDC,3000,59760,329,9736.1,128.84
+86311,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Air,9-Jul-10,5-Jul-10,ARV,SCMS from RDC,1200,27600,108,5121.68,59.51
+86342,Nigeria,PMO - US,From RDC,N/A - From RDC,Air,22-Oct-10,10-Nov-10,ARV,SCMS from RDC,4100,9553,See DN-2025 (ID#:83460),See DN-2025 (ID#:83460),20.6
+86347,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Truck,30-Nov-10,26-Nov-10,ARV,SCMS from RDC,1192,18476,See DN-2035 (ID#:82356),See DN-2035 (ID#:82356),39.83
+86348,Nigeria,PMO - US,From RDC,N/A - From RDC,Air Charter,16-Nov-10,10-Nov-10,ARV,SCMS from RDC,34650,89397,3934,20264.93,192.74
+86432,Guyana,PMO - US,From RDC,N/A - From RDC,Air,27-Jan-12,18-Jan-12,ARV,SCMS from RDC,369,774.9,103,2270.54,1.09
+86447,"Congo, DRC",PMO - US,From RDC,N/A - From RDC,Air,16-Mar-12,14-Mar-12,ARV,SCMS from RDC,291,567.45,See DN-2508 (ID#:85821),See DN-2508 (ID#:85821),0.8
+86556,Guyana,PMO - US,From RDC,N/A - From RDC,Air,18-Apr-13,15-Mar-13,ARV,SCMS from RDC,2871,71085.96,See DN-3060 (ID#:83121),See DN-3060 (ID#:83121),87.93
+86607,Mozambique,PMO - US,From RDC,N/A - From RDC,Truck,31-Oct-13,13-Nov-13,ARV,SCMS from RDC,39997,290778.19,See DN-3339 (ID#:83718),See DN-3339 (ID#:83718),359.69
+86659,Zambia,PMO - US,From RDC,N/A - From RDC,Truck,21-Mar-14,25-Mar-14,ARV,SCMS from RDC,3866,45966.74,638,3526.7,56.86
+86670,Mozambique,PMO - US,From RDC,N/A - From RDC,Truck,3-Jun-14,3-Jun-14,ARV,SCMS from RDC,640,2419.2,See DN-3627 (ID#:83782),See DN-3627 (ID#:83782),2.49
+86678,Mozambique,PMO - US,From RDC,N/A - From RDC,Truck,16-Jun-14,23-May-14,ARV,SCMS from RDC,173309,1405535.99,See DN-3652 (ID#:85463),See DN-3652 (ID#:85463),1444.89
+86720,Tanzania,PMO - US,From RDC,N/A - From RDC,Truck,29-Aug-14,29-Sep-14,ARV,SCMS from RDC,42141,157185.93,See DN-3867 (ID#:84968),See DN-3867 (ID#:84968),194.44
+86737,Côte d'Ivoire,PMO - US,From RDC,N/A - From RDC,Truck,31-Oct-14,24-Oct-14,ARV,SCMS from RDC,2400,32376,213,1422.54,33.28
+86741,"Congo, DRC",PMO - US,From RDC,N/A - From RDC,Air,30-Jan-15,18-Feb-15,ARV,SCMS from RDC,1976,3438.24,See DN-3975 (ID#:82748),See DN-3975 (ID#:82748),3.53
+86799,Zimbabwe,PMO - US,From RDC,N/A - From RDC,Truck,30-Apr-15,8-Apr-15,ARV,SCMS from RDC,47733,91647.36,6368,2592.56,107.87
+86801,Mozambique,PMO - US,From RDC,N/A - From RDC,Truck,29-May-15,15-Jun-15,ARV,SCMS from RDC,28516,220143.52,3772,3567.08,226.31
